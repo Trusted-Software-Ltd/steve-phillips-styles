@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en-GB" data-brand="wickedkit" data-page-title="Showroom - Honda">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Showroom - Honda - Wicked Kit</title>
+<meta name="theme-color" content="#000000">
+<meta name="robots" content="noindex">
+<script>(function(){var b=new URLSearchParams(location.search).get('brand');if(b!=='steve'&&b!=='wickedkit')b='wickedkit';document.documentElement.setAttribute('data-brand',b)})()</script>
+<style>html[data-brand="wickedkit"] .brand-sp{display:none!important}html[data-brand="steve"] .brand-wk{display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{overflow-x:clip;-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:clip}
+img{max-width:100%;height:auto}
+
+.dd-nav{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center}
+.dd-item{position:relative}
+.dd-toggle{font:inherit;color:inherit;background:transparent;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.dd-caret{font-size:.78em;opacity:.85;line-height:1}
+.dd-menu{display:none;position:absolute;top:100%;left:0;min-width:176px;list-style:none;margin:0;padding:6px 0;z-index:1200}
+.dd-item.open>.dd-menu{display:block}
+.dd-sub{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 15px;text-decoration:none;white-space:nowrap}
+.dd-cnt{opacity:.55;font-size:.85em}
+@media(max-width:680px){.dd-menu{min-width:160px;max-width:calc(100vw - 24px)}}
+
+
+:root{--mag:#c81d4e;--link:#ee4377;--ink:#d6d6d6;--dim:#949494;--line:#36363a;
+  --wide:"Michroma","Eurostile Extended","Microgramma D Extended","Eurostile","Square 721 Extended",sans-serif;
+  --text:Verdana,Tahoma,"DejaVu Sans",Geneva,sans-serif}
+body{background:#3c3b40 url(../../assets/original/empty_grid.jpg);color:var(--ink);font:14.5px/1.72 var(--text);padding:20px 12px 44px}
+a{color:var(--link)}
+a:hover{color:#fff}
+.console{width:759px;max-width:100%;margin:0 auto;background:#000;box-shadow:0 0 0 1px #000,0 22px 60px rgba(0,0,0,.58)}
+
+/* ---- exact 759px native header strips + inline dropdown bar beside marque roundels ---- */
+.strip-a{height:46px;background:#646b87 url(../../assets/original/top_pic.jpg) left top no-repeat;background-size:759px 46px}
+.strip-b{min-height:53px;background:#4c3339 url(../../assets/original/nav_bgrnd.jpg) right top no-repeat;display:flex;align-items:center;padding:0 10px;border-bottom:1px solid #5c4b50}
+.dd-nav{gap:2px 10px;padding:6px 0}
+.dd-link,.dd-toggle{font:700 10.5px/1.35 var(--text);letter-spacing:.04em;text-transform:uppercase;color:#fff;text-decoration:none;padding:6px 3px;text-shadow:0 1px 2px rgba(0,0,0,.75)}
+.dd-link:hover,.dd-toggle:hover{color:#ffd0de}
+.dd-link[aria-current="page"],.dd-toggle[data-active="true"]{box-shadow:inset 0 -2px 0 var(--mag)}
+.dd-menu{background:#18181b;border:1px solid #3f3f46;box-shadow:0 14px 32px rgba(0,0,0,.72);min-width:178px}
+.dd-sub{font:400 12.5px/1.35 var(--text);color:#e6e6e6}
+.dd-sub:hover,.dd-sub[aria-current="page"]{background:#292930;color:#fff}
+.dd-sub[aria-current="page"]{border-left:2px solid var(--mag)}
+
+/* subtle brand bar for inner pages / Steve Phillips switch */
+.inner-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 30px;border-bottom:1px solid #1f1f22;font-size:12px;color:var(--dim)}
+.inner-bar a.bmark{text-decoration:none;color:#fff;display:inline-flex;align-items:center;gap:10px}
+.inner-bar .brand-sp{font:italic 400 13px/1.2 var(--wide);color:#fff}
+.inner-bar .ring a{color:#fff;font-weight:700;text-decoration:none}
+.inner-bar .ring a:hover{color:var(--link)}
+
+/* ---- body of the console ---- */
+main{padding:30px 34px 40px;min-height:440px}
+h1,h2,h3,.wide{font-family:var(--wide);font-style:italic;font-weight:400;color:#fff;letter-spacing:.01em}
+h1{font-size:21px;line-height:1.3;margin:0 0 22px}
+h2{font-size:16px;line-height:1.35;margin:34px 0 14px;clear:both}
+h3{font-size:13.5px;line-height:1.4;margin:0 0 8px}
+p{margin:0 0 14px}
+.label{font:italic 400 12px/1.4 var(--wide);color:#fff;text-align:center;margin:26px 0 12px;clear:both}
+.grp{display:flow-root;margin-bottom:10px}
+.print{margin:6px 0 16px;line-height:0}
+.print img{border:3px solid #fff;display:block}
+.print.bare img{border:0}
+.al-center{text-align:center}.al-center img{margin:0 auto}
+.al-left{float:left;margin:4px 20px 12px 0}
+.al-right{float:right;margin:4px 0 12px 20px}
+blockquote{margin:20px auto;padding:16px 20px;border:1px solid #666;font-style:italic;color:#e6e6e6;clear:both}
+blockquote p:last-child{margin-bottom:0}
+blockquote cite{display:block;margin-top:8px;font-style:normal;font-weight:700;color:#fff}
+.sign{font-style:italic;text-align:center;color:#fff}
+.center{text-align:center}
+
+/* ---- home splash (faithful to his centred cat + montage) ---- */
+.splash{text-align:center;padding:12px 0 10px}
+.splash-logo{margin:0 auto 14px;line-height:0}
+.splash-logo .brand-sp{display:block;font:italic 400 30px/1.2 var(--wide);color:#fff;padding:18px 0 6px}
+.splash-logo .brand-sp small{display:block;margin-top:10px;font:italic 400 12px/1 var(--wide);letter-spacing:.2em;text-transform:uppercase;color:var(--link)}
+.splash-cars{width:240px;height:124px;overflow:hidden;margin:0 auto;line-height:0}
+.splash-cars img{margin-top:-83px}
+.strap{margin:10px 0 0;color:#e4e4e4;font-size:14.5px;line-height:1.5}
+.enter{text-align:center;margin:20px 0 0;line-height:0}
+.enter a{display:inline-block;border:1px solid transparent}
+.enter a:hover{border-color:var(--mag)}
+.rule{height:1px;background:var(--line);border:0;margin:34px 0 0}
+
+/* ---- showroom 3-column grid (matching his real showroom) ---- */
+.make-pills{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 22px}
+.make-pills a{font-size:11.5px;padding:4px 9px;border:1px solid #3c3c42;color:#ccc;text-decoration:none}
+.make-pills a:hover,.make-pills a[aria-current="page"]{border-color:var(--mag);background:var(--mag);color:#fff}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.scard{background:#0e0e10;border:1px solid #2b2b30;padding:10px;display:flex;flex-direction:column}
+.scard .spic{display:block;border:2px solid #fff;line-height:0;margin-bottom:10px;background:#000}
+.scard .spic img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.scard h3{margin:0 0 4px;font-family:var(--text);font-style:normal;font-size:13px;font-weight:700;color:#fff}
+.scard h3 a{color:#fff;text-decoration:none}.scard h3 a:hover{color:var(--link)}
+.scard .pr{font:italic 400 13.5px/1.3 var(--wide);color:#fff;margin:0 0 6px}
+.scard .tx{font-size:12px;line-height:1.5;color:#b8b8b8;margin:0 0 8px}
+.scard .foot-lnk{margin-top:auto;font-size:12px;font-weight:700}
+.text-list{margin-top:26px;border-top:1px solid var(--line);padding-top:18px}
+.trow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;padding:12px 0;border-bottom:1px solid #222226;align-items:baseline}
+.trow b{color:#fff;font-size:13.5px}
+.trow .pr{font:italic 400 13px/1.3 var(--wide);color:#fff;white-space:nowrap}
+.trow p{grid-column:1/-1;margin:2px 0 0;font-size:12.5px;color:#b4b4b4}
+.sample{font-size:11px;line-height:1.45;color:var(--dim);margin:5px 0 0}
+
+/* ---- home featured 2-up ---- */
+.now{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:8px}
+.now a.shot{display:block;line-height:0;border:3px solid #fff}
+.now img{width:100%;display:block}
+.now h3{margin:10px 0 2px;font-size:14px}
+.now h3 a{color:#fff;text-decoration:none}.now h3 a:hover{color:var(--link)}
+.price{font:italic 400 14px/1.3 var(--wide);color:#fff}
+.word{border:1px solid #666;padding:22px 24px;margin-top:34px}
+.word .label{text-align:left;margin:0 0 6px;color:var(--link)}
+.word .by{font-weight:700;color:#fff;margin:0}
+
+/* ---- car detail page ---- */
+.back{font-size:12.5px;margin:0 0 12px}
+.hero{margin:0 0 20px}
+.hero img{width:100%;display:block;border:3px solid #fff}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 248px;gap:24px;align-items:start}
+.lead{font-size:15px;line-height:1.72;color:#ececec}
+.card{border:1px solid #666;padding:18px}
+.card .price{font-size:22px;display:block;margin-bottom:12px}
+table{border-collapse:collapse;width:100%;font-size:12.5px;margin:0 0 16px}
+th,td{text-align:left;vertical-align:top;padding:6px 0;border-top:1px solid var(--line);font-weight:400}
+th{color:var(--dim);width:84px;padding-right:8px}
+.btn{display:block;background:var(--mag);color:#fff;text-decoration:none;text-align:center;padding:12px 10px;font:italic 400 12px/1.3 var(--wide)}
+.btn b{display:block;font-size:16px;font-weight:400;margin-top:4px}
+.btn:hover{background:#e0245c;color:#fff}
+.card .small{font-size:12px;color:var(--dim);margin:10px 0 0;text-align:center}
+.hand{margin-top:26px;padding-top:20px;border-top:1px solid var(--line)}
+
+/* ---- profiles & finance ---- */
+.profile-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.profile-tabs a{font:italic 400 11.5px/1.3 var(--wide);padding:6px 12px;border:1px solid #444;color:#ddd;text-decoration:none}
+.profile-tabs a[aria-current="page"],.profile-tabs a:hover{border-color:var(--mag);background:var(--mag);color:#fff}
+.fits{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 28px;margin:20px 0;clear:both}
+.fits ul{margin:0;padding:12px 18px;list-style:none;border:1px solid #666;text-align:center;font-size:13px;min-width:190px}
+.fin-note{border:1px solid #444;background:#111114;padding:12px 14px;font-size:12.5px;color:#b8b8b8;margin-bottom:20px}
+
+/* ---- contact ---- */
+.contact{text-align:center;max-width:560px;margin:0 auto}
+.contact .mark{margin:0 0 14px;line-height:0}
+.contact .mark .brand-sp{font:italic 400 20px/1.3 var(--wide);color:#fff;display:block}
+.contact h2{font-size:13px;margin:24px 0 8px}
+.contact p{margin:0 0 6px}
+.contact .tel{font:italic 400 22px/1.2 var(--wide);color:#fff;text-decoration:none;display:inline-block;margin:4px 0 8px}
+.contact .tel:hover{color:var(--link)}
+
+/* ---- exact 759px native bottom strip ---- */
+.strip-c{height:48px;background:#b27d79 url(../../assets/original/bottom_pic.jpg) left top no-repeat;background-size:759px 48px}
+.foot{padding:14px 34px 18px;font-size:12px;line-height:1.6;color:var(--dim);display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
+.foot a{color:var(--ink);text-decoration:none}
+.foot a:hover{color:var(--link)}
+
+@media(max-width:780px){
+  body{padding:0}
+  .console{box-shadow:none}
+  .strip-a,.strip-c{background-size:cover}
+  .strip-b{background:#2d262b;padding:4px 12px}
+  .inner-bar{padding:10px 16px}
+  main{padding:22px 16px 32px}
+  .now,.grid3,.cols{grid-template-columns:1fr}
+  .al-left,.al-right{float:none;margin:8px 0 14px;text-align:center}
+  .al-left img,.al-right img{margin:0 auto}
+  .foot{padding:12px 16px 18px}
+}
+
+</style>
+</head>
+<body>
+<div class="console">
+<header>
+  <div class="strip-a"></div>
+  <nav class="strip-b" aria-label="Main navigation">
+    <ul class="dd-nav" role="menubar"><li class="dd-item" role="none"><a class="dd-link" role="menuitem" href="index.html">Home</a></li><li class="dd-item has-dd" data-dd="about" role="none"><button type="button" class="dd-toggle" aria-haspopup="true" aria-expanded="false">About <span class="dd-caret" aria-hidden="true">&#9662;</span></button><ul class="dd-menu" role="menu" aria-label="About"><li role="none"><a class="dd-sub" role="menuitem" href="what-we-do.html">What We Do</a></li><li role="none"><a class="dd-sub" role="menuitem" href="history.html">History</a></li><li role="none"><a class="dd-sub" role="menuitem" href="whats-the-word.html">What's The Word</a></li><li role="none"><a class="dd-sub" role="menuitem" href="contact.html">Contact Us</a></li></ul></li><li class="dd-item has-dd" data-dd="showroom" role="none"><button type="button" class="dd-toggle" aria-haspopup="true" aria-expanded="false" data-active="true">Showroom <span class="dd-caret" aria-hidden="true">&#9662;</span></button><ul class="dd-menu" role="menu" aria-label="Showroom"><li role="none"><a class="dd-sub" role="menuitem" href="showroom.html">All Cars</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-suzuki.html">Suzuki</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-honda.html" aria-current="page">Honda</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-mitsubishi.html">Mitsubishi</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-subaru.html">Subaru</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-nissan.html">Nissan</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-mazda.html">Mazda</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-mg.html">MG</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-ferrari.html">Ferrari</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-others.html">Others</a></li></ul></li><li class="dd-item has-dd" data-dd="profiles" role="none"><button type="button" class="dd-toggle" aria-haspopup="true" aria-expanded="false">Car Profile <span class="dd-caret" aria-hidden="true">&#9662;</span></button><ul class="dd-menu" role="menu" aria-label="Car Profile"><li role="none"><a class="dd-sub" role="menuitem" href="profile-mitsubishi.html">Mitsubishi</a></li><li role="none"><a class="dd-sub" role="menuitem" href="profile-subaru.html">Subaru</a></li><li role="none"><a class="dd-sub" role="menuitem" href="profile-nissan.html">Nissan</a></li></ul></li><li class="dd-item" role="none"><a class="dd-link" role="menuitem" href="finance.html">Finance</a></li></ul>
+  </nav>
+  <div class="inner-bar">
+    <a class="bmark" href="index.html" aria-label="Home">
+      <span class="brand-wk"><img src="../../assets/original/Wickedkit-3-600.png" width="600" height="308" alt="Wicked Kit" style="width:92px;max-width:100%;height:auto"></span>
+      <span class="brand-sp">Steve Phillips Specialist Cars</span>
+    </a>
+    <span class="ring">Ring Steve: <a href="tel:01942919696">01942 919696</a></span>
+  </div>
+</header>
+<main>
+<h1>Showroom - Honda</h1>
+<div class="make-pills"><a href="showroom.html">All (40)</a><a href="showroom-suzuki.html">Suzuki (1)</a><a href="showroom-honda.html" aria-current="page">Honda (5)</a><a href="showroom-mitsubishi.html">Mitsubishi (10)</a><a href="showroom-subaru.html">Subaru (9)</a><a href="showroom-nissan.html">Nissan (3)</a><a href="showroom-mazda.html">Mazda (1)</a><a href="showroom-mg.html">MG (4)</a><a href="showroom-ferrari.html">Ferrari (1)</a><a href="showroom-others.html">Others (6)</a></div>
+<div class="grid3"><article class="scard">
+      <a class="spic" href="car-s2000.html"><img src="../../assets/stock/s2000-red.jpg" width="1248" height="832" alt="Honda S2000 in bright red"></a>
+      <h3><a href="car-s2000.html">HONDA S2000</a></h3>
+      <div class="pr">£16,495</div>
+      <p class="tx">HONDA S2000, 1999 T Reg, Stunning Bright Red with black half leather trim. 8000 miles only, twin air bags, air conditioni...</p>
+      <p class="sample">Sample picture. Steve’s own photograph of the car goes here.</p>
+      <div class="foot-lnk"><a href="car-s2000.html">See this car</a></div>
+    </article></div>
+<div class="text-list" >
+    <h2 style="margin-top:0">More Showroom - Honda</h2>
+    <article class="trow">
+      <b>220 bhp Japanese 2002 51 reg</b>
+      <span class="pr">£15495,</span>
+      <p>220 bhp Japanese only version, Blue with Blue Recaros, 2002 51 reg, 2000 miles only,cat 1 alarm,cd,air conditioning, twin airbags, rear wiper, privacy glass, immaculate unmarked example.choice of 3 from £15495, This is becoming a very popular choice as an alternative to the more common Civic R………..due in early April, give us a call for latest details, ……………… delivered anywhere UK free £16,995.00</p>
+    </article>
+<article class="trow">
+      <b>220 bhp Japanese 2002 reg</b>
+      <span class="pr">£15495</span>
+      <p>220 bhp Japanese only version, Honda Racing White with Red Recaros, 2002 02 reg, 4000 miles only,cat 1 alarm,cd,air conditioning, twin airbags, rear wiper, privacy glass, immaculate unmarked example.choice of 3 from £15495 delivered anywhere UK free £17,495.00</p>
+    </article>
+<article class="trow">
+      <b>Also available Honda Integra Type-R DC5</b>
+      <span class="pr">£16495,</span>
+      <p>220 bhp Japanese only version,2003 03 reg, very low miles only,cat 1 alarm,cd,air conditioning, twin airbags, privacy glass,limited slip differential, rear wiper, parcel shelf,folding mirrors immaculate unmarked example.this is becoming a very popular choice as an alternative to the more common Civic R, we have only one car in stock now, Championship white with Red Recaro trim, stunning unmarked examples from £16495, delivered anywhere UK free finance example £5000 deposit followed by 60 x £229, other periods available by request………..This car comes with a bumper to bumper 12 month warranty £18,495.00</p>
+    </article>
+<article class="trow">
+      <b>Honda Civic Type R</b>
+      <span class="pr">£15,495</span>
+      <p>2002 02 White with Red Recaro trim, extremley rare 220 BHP Japanese version with limited slip differential, its called a Honda of the UK version, built here in Swindon for the Japanese market only, shipped to Japan by Honda and back by to the UK by me, 8000 Japanese miles only, climate control, twin airbags,cat 1 alarm,rear privacy glass,This colour is only available in Japan and we dont know of any other white Civics in the UK, available immediately.not a cheap car but faster and better than a uk version and very very rare………..Sold but call me we may get another delivered anywhere UK free £15,495.00</p>
+    </article>
+  </div>
+</main>
+<footer>
+  <div class="strip-c"></div>
+  <div class="foot">
+    <span><span class="brand-wk">Wicked Kit</span><span class="brand-sp">Steve Phillips Specialist Cars</span> &middot; Standish, near Wigan &middot; Viewing by appointment</span>
+    <span><a href="tel:01942919696">01942 919696</a> &middot; <a href="mailto:stevephillips183@live.co.uk">stevephillips183@live.co.uk</a></span>
+  </div>
+</footer>
+</div>
+<script>(function(){
+var root=document.documentElement,names={wickedkit:"Wicked Kit",steve:"Steve Phillips Specialist Cars"};
+var q=new URLSearchParams(location.search).get('brand');
+function links(b){var as=document.querySelectorAll('a[href]');for(var i=0;i<as.length;i++){var h=as[i].getAttribute('href');if(!/^[a-z0-9-]+\.html([?#]|$)/i.test(h))continue;var hash='',n=h.indexOf('#');if(n>-1){hash=h.slice(n);h=h.slice(0,n)}as[i].setAttribute('href',h.split('?')[0]+'?brand='+b+hash)}}
+function title(b){var t=root.getAttribute('data-page-title');if(t)document.title=t+' - '+names[b]}
+function set(b,write){if(!names[b])return;root.setAttribute('data-brand',b);links(b);title(b);if(write){try{var u=new URL(location.href);u.searchParams.set('brand',b);history.replaceState(null,'',u)}catch(e){}}}
+window.addEventListener('message',function(e){var d=e&&e.data;if(d&&d.type==='set-brand')set(d.brand,true)});
+window.__setBrand=function(b){set(b,true)};
+if(names[q])set(q,false);else title(root.getAttribute('data-brand'));
+try{if(window.parent!==window)window.parent.postMessage({type:'brand-ready',brand:root.getAttribute('data-brand')},'*')}catch(e){}
+})()</script>
+<script>(function(){
+var items=document.querySelectorAll('.dd-item.has-dd');
+var canHover=function(){return window.innerWidth>760&&window.matchMedia&&window.matchMedia('(hover:hover) and (pointer:fine)').matches};
+function closeAll(except){items.forEach(function(it){if(it===except)return;it.classList.remove('open');var b=it.querySelector('.dd-toggle');if(b)b.setAttribute('aria-expanded','false')})}
+function keepInView(menu){
+  menu.style.left='';menu.style.right='';
+  var r=menu.getBoundingClientRect();
+  if(r.right>window.innerWidth-8){menu.style.left='auto';menu.style.right='0';r=menu.getBoundingClientRect()}
+  if(r.left<8){menu.style.left=(8-menu.parentElement.getBoundingClientRect().left)+'px';menu.style.right='auto'}
+}
+function openItem(it,btn,menu){closeAll(it);it.classList.add('open');btn.setAttribute('aria-expanded','true');keepInView(menu)}
+items.forEach(function(it){
+  var btn=it.querySelector('.dd-toggle'),menu=it.querySelector('.dd-menu');
+  if(!btn||!menu)return;
+  btn.addEventListener('click',function(e){
+    e.preventDefault();e.stopPropagation();
+    if(it.classList.contains('open')&&Date.now()-(it._hoverAt||0)>350){closeAll(null)}
+    else{openItem(it,btn,menu)}
+  });
+  it.addEventListener('mouseenter',function(){if(canHover()){it._hoverAt=Date.now();openItem(it,btn,menu)}});
+  it.addEventListener('mouseleave',function(){if(canHover()){it.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
+});
+document.addEventListener('click',function(){closeAll(null)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll(null);if(document.activeElement&&document.activeElement.blur)document.activeElement.blur()}});
+})()</script>
+<script src="../../assets/switcher.js"></script>
+</body>
+</html>

@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en-GB" data-brand="wickedkit" data-page-title="Finance">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finance - Wicked Kit</title>
+<meta name="theme-color" content="#000000">
+<meta name="robots" content="noindex">
+<script>(function(){var b=new URLSearchParams(location.search).get('brand');if(b!=='steve'&&b!=='wickedkit')b='wickedkit';document.documentElement.setAttribute('data-brand',b)})()</script>
+<style>html[data-brand="wickedkit"] .brand-sp{display:none!important}html[data-brand="steve"] .brand-wk{display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{overflow-x:clip;-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:clip}
+img{max-width:100%;height:auto}
+
+.dd-nav{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center}
+.dd-item{position:relative}
+.dd-toggle{font:inherit;color:inherit;background:transparent;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.dd-caret{font-size:.78em;opacity:.85;line-height:1}
+.dd-menu{display:none;position:absolute;top:100%;left:0;min-width:176px;list-style:none;margin:0;padding:6px 0;z-index:1200}
+.dd-item.open>.dd-menu{display:block}
+.dd-sub{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 15px;text-decoration:none;white-space:nowrap}
+.dd-cnt{opacity:.55;font-size:.85em}
+@media(max-width:680px){.dd-menu{min-width:160px;max-width:calc(100vw - 24px)}}
+
+
+:root{--card:#000;--ground:#0e0d0c;--edge:#433e38;--fold:#272420;--ink:#e2dcd2;--soft:#bab2a5;--dim:#958d82;--paper:#faf7f1;
+  --mag:#c81d4e;--hot:#ee4377;
+  --wide:"Michroma","Eurostile Extended","Microgramma D Extended","Eurostile","Square 721 Extended",sans-serif;
+  --text:"Newsreader","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --pad:56px}
+html{background:var(--ground)}
+body{background:var(--ground);color:var(--ink);font:400 18.5px/1.64 var(--text);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--hot);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:#fff}
+:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+p{margin:0 0 1em}
+p:last-child{margin-bottom:0}
+figure{margin:0}
+h1,h2,h3{margin:0;font-family:var(--wide);font-style:italic;font-weight:400;color:var(--paper);letter-spacing:.005em}
+.wrap{width:min(1280px,100% - 72px);margin-inline:auto}
+
+/* ---- masthead ---- */
+.mast{display:grid;grid-template-columns:auto 1fr auto;align-items:center;column-gap:32px;padding:24px 0 26px}
+.mark{display:block;text-decoration:none;line-height:0}
+.mark .brand-sp{display:block;font:italic 400 15px/1.3 var(--wide);color:var(--paper);white-space:nowrap}
+.mark .brand-sp i{display:block;margin-top:5px;font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--hot)}
+.dd-nav{justify-content:center;gap:4px 24px}
+.dd-link,.dd-toggle{display:inline-flex;align-items:center;padding:9px 2px 8px;font:italic 400 12px/1 var(--wide);color:var(--ink);text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent}
+.dd-link:hover,.dd-toggle:hover{color:#fff}
+.dd-link[aria-current="page"],.dd-toggle[data-active="true"]{color:#fff;border-bottom-color:var(--mag)}
+.dd-menu{background:#121110;border:1px solid var(--edge);box-shadow:0 16px 36px rgba(0,0,0,.85);min-width:196px}
+.dd-sub{font:400 15px/1.35 var(--text);color:var(--paper);padding:10px 16px}
+.dd-sub:hover,.dd-sub[aria-current="page"]{background:#211f1c;color:#fff}
+.dd-sub[aria-current="page"]{border-left:2px solid var(--mag)}
+.tel{display:block;text-align:right;text-decoration:none;font:italic 400 15px/1.2 var(--wide);color:var(--paper);white-space:nowrap}
+.tel small{display:block;margin-bottom:3px;font:italic 400 14px/1.2 var(--text);color:var(--soft)}
+.tel:hover{color:var(--hot)}
+.make-pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+.make-pills a{font:italic 400 11.5px/1 var(--wide);padding:9px 13px;border:1px solid var(--edge);background:#000;color:var(--ink);text-decoration:none}
+.make-pills a:hover,.make-pills a[aria-current="page"]{border-color:var(--mag);background:var(--mag);color:#fff}
+.text-lots{display:grid;grid-template-columns:1fr 1fr}
+.tlot{padding:28px var(--pad);border-top:1px solid var(--fold)}
+.tlot:nth-child(even){border-left:1px solid var(--fold)}
+.tlot:nth-child(-n+2){border-top:0}
+.tlot-h{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin-bottom:8px}
+.tlot h3{font-size:15px;line-height:1.35}
+.tlot .price{font-size:16px}
+.tlot p{font-size:16px;line-height:1.58;color:var(--ink)}
+.fin-note{padding:14px 18px;border:1px solid var(--edge);background:#0d0c0b;font:italic 400 15.5px/1.45 var(--text);color:var(--soft);margin-bottom:22px}
+
+/* ---- the album: a spread is two leaves and a fold ---- */
+.spread{position:relative;display:grid;grid-template-columns:1fr 1fr;background:var(--card);border:1px solid var(--edge);margin:0 0 58px;
+  box-shadow:4px 4px 0 -1px var(--card),4px 4px 0 0 #2f2c28,8px 8px 0 -1px var(--card),8px 8px 0 0 #24221f}
+.leaf{position:relative;display:flex;flex-direction:column;min-width:0;padding:48px var(--pad) 68px}
+.leaf+.leaf{border-left:1px solid var(--fold)}
+.chapter .leaf{min-height:500px}
+.zone{margin-block:auto;display:flex;flex-direction:column;gap:30px;min-width:0}
+.folio{position:absolute;bottom:24px;font:italic 400 10px/1 var(--wide);color:var(--dim);letter-spacing:.1em}
+.folio.l{left:var(--pad)}.folio.r{right:var(--pad)}
+.band{grid-column:1/-1;border-top:1px solid var(--fold);padding:28px var(--pad) 36px}
+.band-k{font:italic 400 10px/1 var(--wide);letter-spacing:.2em;text-transform:uppercase;color:var(--dim);margin:0 0 20px}
+
+/* chapter head: the number hangs, the name sits beside it */
+.ch{display:grid;grid-template-columns:74px minmax(0,1fr);align-items:baseline;min-height:92px;margin:0 0 12px}
+.ch-no{font:italic 400 31px/1 var(--wide);color:var(--mag)}
+.ch h2{font-size:26px;line-height:1.25}
+.ch h2 small{display:block;margin-top:5px;font:italic 400 19px/1.3 var(--text);color:var(--soft);letter-spacing:0}
+
+/* a mounted print: white keyline, the file's own size, caption in his words */
+.mount{display:block;background:#fff;padding:6px;line-height:0;max-width:100%}
+.mount img{display:block}
+.mount.bare{background:none;padding:0}
+a:hover>.mount:not(.bare),a:hover .mount.big{background:var(--hot)}
+.plate{max-width:100%;margin-inline:auto}
+figcaption{margin-top:13px;font:italic 400 15px/1.45 var(--text);color:var(--soft)}
+.no{display:inline-block;margin-right:11px;font:italic 400 9.5px/1 var(--wide);letter-spacing:.08em;color:var(--dim);font-style:italic}
+.stag{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:24px;align-items:end}
+.stag figcaption{margin:0 0 -3px}
+.stag.flip{grid-template-columns:minmax(0,1fr) auto}
+.stag.flip .mount{order:2}
+.stag.flip figcaption{text-align:right}
+.stag .no{display:block;margin:0 0 9px}
+.said{margin:0;padding:1px 0 1px 20px;border-left:1px solid var(--mag);font-style:italic;color:#e8e2d8}
+.said cite,.cite{display:block;margin-top:9px;font:400 13.5px/1.4 var(--text);font-style:normal;color:var(--soft)}
+.clip{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:30px;align-items:center}
+.clip-k{font:italic 400 11px/1.4 var(--wide);color:var(--paper);margin:0 0 12px}
+.clip blockquote{margin:0;font:italic 400 16px/1.56 var(--text);color:#e8e2d8}
+
+/* ---- cover ---- */
+.cover .leaf{min-height:372px;padding-top:54px;padding-bottom:54px}
+.cover-mark{margin:auto;text-align:center;line-height:0}
+.cover-mark .brand-sp{display:block;font:italic 400 40px/1.15 var(--wide);color:var(--paper)}
+.cover-mark .brand-sp i{display:block;margin-top:14px;font-size:14px;letter-spacing:.3em;text-transform:uppercase;color:var(--hot)}
+.cover-line{display:block;margin-top:26px;font:italic 400 19px/1.3 var(--text);color:var(--soft);letter-spacing:0}
+.cover-said{margin:auto 0;max-width:500px}
+.cover-said p{font:400 29px/1.32 var(--text);color:var(--paper);margin:0;letter-spacing:-.005em}
+.cover-said .cite{margin-top:18px;font-size:15px}
+.strip{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:22px 14px;list-style:none;margin:0;padding:0}
+.strip a{display:inline-flex;flex-direction:column;align-items:flex-start;text-decoration:none;color:var(--ink)}
+.strip .mount{padding:3px;max-width:none}
+.strip img{height:60px!important;width:auto!important;max-width:none!important}
+.tile{display:flex;align-items:center;justify-content:center;height:66px;width:88px;border:1px solid var(--edge);font:italic 400 15px/1 var(--wide);color:var(--paper)}
+.strip a:hover .tile{border-color:var(--hot)}
+.s-no{margin-top:11px;font:italic 400 9.5px/1 var(--wide);letter-spacing:.08em;color:var(--hot)}
+.s-name{margin-top:5px;font:400 14px/1.25 var(--text);white-space:nowrap}
+.strip a:hover .s-name{color:#fff}
+
+/* ---- the evo piece and the profiles: text runs down one leaf and on to the next ---- */
+.flow{display:block}
+.flow::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px solid var(--fold)}
+.cols{columns:2;column-gap:calc(var(--pad)*2);padding:50px var(--pad) 70px;orphans:3;widows:3}
+.cols>*{break-inside:avoid}
+.cols>p{break-inside:auto}
+.kicker{font:italic 400 10px/1 var(--wide);letter-spacing:.2em;text-transform:uppercase;color:var(--hot);margin:0 0 14px}
+.headline{font-size:24px;line-height:1.3;margin:0 0 24px}
+.byline{font:italic 400 11px/1.4 var(--wide);color:var(--paper);margin-top:1.4em}
+
+/* ---- twenty-five 22Bs: words only ---- */
+.ledger{margin:0;padding:0;list-style:none}
+.ledger li{padding:20px 0 22px;border-top:1px solid var(--fold);font:italic 400 21px/1.4 var(--text);color:var(--ink)}
+.ledger li:last-child{border-bottom:1px solid var(--fold)}
+.ledger b{font:italic 400 40px/1 var(--wide);color:var(--paper);margin:0 6px 0 2px}
+
+/* ---- standish today ---- */
+.mount.big{padding:7px}
+.mount.big img{width:100%;max-width:1248px}
+.tag{display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;flex-wrap:wrap;margin-top:18px}
+.tag h3{font-size:17px;line-height:1.3}
+.tag h3 a{color:var(--paper);text-decoration:none}
+.tag h3 a:hover{color:var(--hot)}
+.price{font:italic 400 17px/1.2 var(--wide);color:var(--paper);white-space:nowrap}
+.sample{margin:9px 0 0;font:italic 400 13.5px/1.45 var(--text);color:var(--soft)}
+.band-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px 30px;flex-wrap:wrap;margin:0 0 22px}
+.band-top .band-k{margin:0}
+.more{font:italic 400 11.5px/1.3 var(--wide);color:var(--hot);text-decoration:none}
+.more:hover{color:#fff}
+.four{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px 20px}
+.four a{display:block;width:212px;text-decoration:none;color:var(--ink)}
+.four b{display:block;margin-top:13px;font:400 15.5px/1.3 var(--text);color:var(--paper)}
+.four span.price{display:block;margin-top:5px;font-size:13px}
+
+/* ---- inner pages ---- */
+.ptitle{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin:8px 0 26px}
+.ptitle h1{font-size:27px;line-height:1.2}
+.ptitle p{margin:0;font:italic 400 15px/1.3 var(--text);color:var(--soft)}
+.board{display:block;padding:54px 0 74px}
+.board::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px solid var(--fold)}
+.board>.ch{width:50%;padding:0 var(--pad);min-height:0;margin-bottom:38px;display:block}
+.board>.ch h2{font-size:22px}
+.rows{display:grid;row-gap:62px}
+.row{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.row>*{min-width:0;padding:0 var(--pad)}
+.row.flip .row-fig{order:2}
+.row-fig figcaption{margin-top:12px}
+.row-fig .no{font-size:12px;color:var(--mag);margin:0}
+blockquote.pull{margin:0;padding:1px 0 1px 20px;border-left:1px solid var(--mag);font:italic 400 19px/1.5 var(--text);color:#e8e2d8}
+.sign{font:italic 400 13px/1.4 var(--wide);color:var(--paper);margin-top:20px}
+.label{font:italic 400 11px/1.4 var(--wide);color:var(--paper);margin:0 0 12px}
+
+/* ---- profiles ---- */
+.index3{display:grid;grid-template-columns:repeat(3,1fr)}
+.index3 a{display:flex;flex-direction:column;padding:34px var(--pad) 36px;text-decoration:none;color:var(--ink);min-width:0}
+.index3 a+a{border-left:1px solid var(--fold)}
+.index3 .ch-no{font-size:22px}
+.make{font:italic 400 15px/1.3 var(--text);color:var(--soft);margin:12px 0 2px}
+.index3 h2{font-size:17px;line-height:1.3}
+.index3 a:hover h2{color:var(--hot)}
+.index3 .art{margin-top:auto;padding-top:22px;height:122px;display:flex;align-items:flex-end;line-height:0}
+.index3 .art img{max-height:112px;width:auto!important;height:auto!important;max-width:100%}
+.index3 a[aria-current="page"]{background:#0d0c0b}
+.index3 a[aria-current="page"] h2{color:var(--hot)}
+.pf-head{display:grid;grid-template-columns:74px minmax(0,1fr);align-items:baseline;margin:0 0 26px}
+.pf-head .make{margin:0 0 4px}
+.pf-head h2{font-size:24px;line-height:1.25}
+.pf-art{margin:0 0 28px}
+.cols blockquote{margin:1.5em 0;padding:1px 0 1px 20px;border-left:1px solid var(--mag);font-style:italic;color:#e8e2d8}
+.cols blockquote p{margin:0}
+.cols blockquote cite{display:block;margin-top:8px;font:400 13.5px/1.4 var(--text);font-style:normal;color:var(--soft)}
+.cols .clip{margin:1.7em 0}
+.cols .clip blockquote{border:0;padding:0;margin:0}
+.aside{margin:1.6em 0;padding:16px 0 18px;border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
+.aside-k{font:italic 400 11px/1 var(--wide);color:var(--hot);letter-spacing:.06em;margin:0 0 12px}
+.fits{display:grid;grid-template-columns:1fr 1fr;gap:0 30px;margin:1.5em 0}
+.fits ul{margin:0;padding:14px 0 0;list-style:none;border-top:1px solid var(--edge);font-size:16px;line-height:1.75}
+
+/* ---- showroom ---- */
+.lead-car p.text{margin:16px 0 0}
+.lead-car .foot-line{margin:14px 0 0}
+.lots{display:grid;grid-template-columns:1fr 1fr}
+.lots::before{display:none}
+.lot{padding:46px var(--pad) 50px;min-width:0;scroll-margin-top:20px}
+.lot:nth-child(even){border-left:1px solid var(--fold)}
+.lot:nth-child(n+3){border-top:1px solid var(--fold)}
+.lot-top{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:26px;align-items:end;margin:0 0 20px}
+.lot-top h2{font-size:15px;line-height:1.4}
+.lot-top .price{display:block;margin-top:10px;font-size:20px}
+.lot p{font-size:16.5px;line-height:1.6}
+
+/* ---- a car ---- */
+.car{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.car h1{font-size:24px;line-height:1.25}
+.car .price.big{display:block;font-size:30px;margin:12px 0 24px}
+.here{color:var(--paper)}
+table{border-collapse:collapse;width:100%;margin:26px 0 28px;font-size:16px;line-height:1.45}
+th,td{text-align:left;vertical-align:top;padding:9px 0 8px;border-top:1px solid var(--fold);font-weight:400}
+tr:last-child th,tr:last-child td{border-bottom:1px solid var(--fold)}
+th{width:118px;padding-right:14px;font-style:italic;color:var(--soft)}
+td.todo{font-style:italic;color:var(--dim)}
+.ring{display:block;background:var(--mag);color:#fff;text-decoration:none;padding:17px 22px 18px;font:italic 400 12.5px/1.3 var(--wide)}
+.ring b{display:block;margin-top:7px;font-weight:400;font-size:23px;letter-spacing:.02em}
+.ring:hover{background:#de2459;color:#fff}
+.by-appt{margin:14px 0 0;font:italic 400 15px/1.4 var(--text);color:var(--soft)}
+
+/* ---- contact ---- */
+.contact .leaf{min-height:440px}
+.contact h1{font-size:27px;margin-bottom:34px}
+.big-tel{display:inline-block;font:italic 400 34px/1.15 var(--wide);color:var(--paper);text-decoration:none;margin:4px 0 16px}
+.big-tel:hover{color:var(--hot)}
+.contact .k{font:italic 400 17px/1.3 var(--text);color:var(--soft);margin:0}
+.way{padding:22px 0 24px;border-top:1px solid var(--fold)}
+.way:last-child{border-bottom:1px solid var(--fold)}
+.way h2{font-size:15px;margin:0 0 10px}
+.way p{margin:0 0 4px}
+
+/* ---- foot ---- */
+.foot{display:flex;justify-content:space-between;gap:6px 30px;flex-wrap:wrap;padding:4px 0 44px;font-size:15px;line-height:1.5;color:var(--soft)}
+.foot p{margin:0}
+.foot a{color:var(--ink);text-decoration:none;margin-left:22px}
+.foot a:first-child{margin-left:0}
+.foot a:hover{color:var(--hot)}
+
+@media (max-width:1040px){
+  :root{--pad:40px}
+  .wrap{width:min(700px,100% - 40px)}
+  .mast{grid-template-columns:1fr auto;row-gap:16px;padding:18px 0 14px}
+  .mast .dd-nav{grid-column:1/-1;grid-row:2;border-top:1px solid var(--fold);border-bottom:1px solid var(--fold);padding:8px 0;gap:4px 16px}
+  .dd-link,.dd-toggle{padding:8px 2px;font-size:11px}
+  .text-lots{grid-template-columns:1fr}
+  .tlot:nth-child(even){border-left:0}
+  .tlot:nth-child(n+2){border-top:1px solid var(--fold)}
+  .spread{grid-template-columns:1fr;margin-bottom:34px;box-shadow:none}
+  .leaf{padding:34px var(--pad) 40px}
+  .leaf+.leaf{border-left:0;border-top:1px solid var(--fold)}
+  .chapter .leaf,.cover .leaf,.contact .leaf{min-height:0}
+  .ch.ghost,.folio{display:none}
+  .ch{min-height:0;margin-bottom:26px}
+  .zone{margin-block:0}
+  .flow::before,.board::before{display:none}
+  .cols{columns:1;padding:34px var(--pad) 40px}
+  .cover .leaf{padding-top:40px;padding-bottom:40px}
+  .cover-said{margin:0}
+  .strip{justify-content:flex-start;gap:20px 16px}
+  .board{padding:36px 0 44px}
+  .board>.ch{width:auto;margin-bottom:26px}
+  .rows{row-gap:44px}
+  .row{grid-template-columns:1fr;row-gap:20px}
+  .row.flip .row-fig{order:0}
+  .index3{grid-template-columns:1fr}
+  .index3 a{padding:26px var(--pad) 28px}
+  .index3 a+a{border-left:0;border-top:1px solid var(--fold)}
+  .index3 .art{height:auto;padding-top:16px}
+  .lots{grid-template-columns:1fr}
+  .lot{padding:34px var(--pad) 38px}
+  .lot:nth-child(even){border-left:0}
+  .lot:nth-child(n+2){border-top:1px solid var(--fold)}
+  .car{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  :root{--pad:20px}
+  body{font-size:17px}
+  .wrap{width:100%}
+  .mast{padding:16px 20px 0;column-gap:12px}
+  .mast .dd-nav{margin:0 -20px;padding:8px 14px}
+  .mark .brand-sp{font-size:13px}
+  .mark .brand-sp i{font-size:8px}
+  .tel{font-size:13px}
+  .tel small{font-size:13px}
+  main{margin-top:22px}
+  .spread{border-left:0;border-right:0;margin-bottom:26px}
+  .ch{grid-template-columns:52px minmax(0,1fr)}
+  .ch-no{font-size:23px}
+  .ch h2{font-size:19px}
+  .ch h2 small{font-size:17.5px}
+  .cover-mark .brand-sp{font-size:25px}
+  .cover-mark .brand-sp i{font-size:10.5px}
+  .cover-said p{font-size:23px}
+  .strip img{height:46px!important}
+  .tile{height:52px;width:66px;font-size:12px}
+  .s-name{font-size:13.5px}
+  .stag,.stag.flip{display:block}
+  .stag figcaption{margin:12px 0 0}
+  .stag.flip .mount{margin-left:auto;width:fit-content}
+  .clip{grid-template-columns:1fr;row-gap:20px;justify-items:start}
+  .headline{font-size:19px}
+  .ledger li{font-size:19px}
+  .ledger b{font-size:30px}
+  .four{justify-content:space-around}
+  .ptitle{margin:0 20px 20px}
+  .ptitle h1{font-size:21px}
+  .board>.ch h2{font-size:18px}
+  .pf-head{grid-template-columns:52px minmax(0,1fr)}
+  .pf-head h2{font-size:19px}
+  .fits{grid-template-columns:1fr;gap:18px}
+  .lot-top{grid-template-columns:1fr;row-gap:16px}
+  .car h1{font-size:20px}
+  .car .price.big{font-size:25px}
+  .big-tel{font-size:25px}
+  .foot{display:block;padding:2px 20px 34px}
+  .foot p+p{margin-top:8px}
+  .foot a{display:block;margin:0}
+}
+
+</style>
+</head>
+<body>
+<header class="mast wrap">
+  <a class="mark" href="index.html" aria-label="Home">
+    <span class="brand-wk"><img src="../../assets/original/Wickedkit-3-600.png" width="600" height="308" alt="Wicked Kit" style="width:122px;max-width:100%;height:auto"></span>
+    <span class="brand-sp">Steve Phillips<i>Specialist Cars</i></span>
+  </a>
+  <ul class="dd-nav" role="menubar"><li class="dd-item" role="none"><a class="dd-link" role="menuitem" href="index.html">Home</a></li><li class="dd-item has-dd" data-dd="about" role="none"><button type="button" class="dd-toggle" aria-haspopup="true" aria-expanded="false">About <span class="dd-caret" aria-hidden="true">&#9662;</span></button><ul class="dd-menu" role="menu" aria-label="About"><li role="none"><a class="dd-sub" role="menuitem" href="what-we-do.html">What We Do</a></li><li role="none"><a class="dd-sub" role="menuitem" href="history.html">History</a></li><li role="none"><a class="dd-sub" role="menuitem" href="whats-the-word.html">What's The Word</a></li><li role="none"><a class="dd-sub" role="menuitem" href="contact.html">Contact Us</a></li></ul></li><li class="dd-item has-dd" data-dd="showroom" role="none"><button type="button" class="dd-toggle" aria-haspopup="true" aria-expanded="false">Showroom <span class="dd-caret" aria-hidden="true">&#9662;</span></button><ul class="dd-menu" role="menu" aria-label="Showroom"><li role="none"><a class="dd-sub" role="menuitem" href="showroom.html">All Cars</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-suzuki.html">Suzuki</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-honda.html">Honda</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-mitsubishi.html">Mitsubishi</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-subaru.html">Subaru</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-nissan.html">Nissan</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-mazda.html">Mazda</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-mg.html">MG</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-ferrari.html">Ferrari</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-others.html">Others</a></li></ul></li><li class="dd-item has-dd" data-dd="profiles" role="none"><button type="button" class="dd-toggle" aria-haspopup="true" aria-expanded="false">Car Profile <span class="dd-caret" aria-hidden="true">&#9662;</span></button><ul class="dd-menu" role="menu" aria-label="Car Profile"><li role="none"><a class="dd-sub" role="menuitem" href="profile-mitsubishi.html">Mitsubishi</a></li><li role="none"><a class="dd-sub" role="menuitem" href="profile-subaru.html">Subaru</a></li><li role="none"><a class="dd-sub" role="menuitem" href="profile-nissan.html">Nissan</a></li></ul></li><li class="dd-item" role="none"><a class="dd-link" role="menuitem" href="finance.html" aria-current="page">Finance</a></li></ul>
+  <a class="tel" href="tel:01942919696"><small>Ring Steve</small>01942 919696</a>
+</header>
+<main class="wrap">
+<div class="ptitle"><h1>Finance</h1><p>Viewing by appointment</p></div>
+<section class="spread">
+<div class="leaf"><div class="zone"><figure class="plate" style="width:142px"><span class="mount" style="width:142px"><img src="../../assets/original/motoring_motoring_finance.jpg" width="130" height="130" alt="Car finance calculator" loading="lazy" style="width:130px;max-width:100%;height:auto"></span></figure>
+<figure class="plate" style="width:135px"><span class="mount bare" style="width:135px"><img src="../../assets/original/first_national.gif" width="135" height="75" alt="First National Finance" loading="lazy" style="width:135px;max-width:100%;height:auto"></span></figure></div><span class="folio l" aria-hidden="true">1</span></div>
+<div class="leaf"><div class="zone"><p class="fin-note">Wording below is taken from your Langtree Garage archive. Current finance or broker wording will be confirmed with you before anything goes live.</p>
+<div class="words"><p>Buying a car is a big decision and is certainly one of the largest purchases the majority of us will make, with the majority of cars on the road being purchased with some sort of finance it is wise to consider the various options available.</p><p>To assist in the purchase of your next car, various options can be discussed - ring Steve to talk through what is available on a particular vehicle.</p></div>
+<p>Ring Steve on <a href="tel:01942919696">01942 919696</a> or email <a href="mailto:stevephillips183@live.co.uk">stevephillips183@live.co.uk</a> to discuss options on a specific car.</p></div><span class="folio r" aria-hidden="true">2</span></div>
+</section>
+</main>
+<footer class="foot wrap">
+  <p><span class="brand-wk">Wicked Kit</span><span class="brand-sp">Steve Phillips Specialist Cars</span>, Standish, near Wigan. Viewing by appointment.</p>
+  <p><a href="tel:01942919696">01942 919696</a><a href="mailto:stevephillips183@live.co.uk">stevephillips183@live.co.uk</a></p>
+</footer>
+<script>(function(){
+var root=document.documentElement,names={wickedkit:"Wicked Kit",steve:"Steve Phillips Specialist Cars"};
+var q=new URLSearchParams(location.search).get('brand');
+function links(b){var as=document.querySelectorAll('a[href]');for(var i=0;i<as.length;i++){var h=as[i].getAttribute('href');if(!/^[a-z0-9-]+\.html([?#]|$)/i.test(h))continue;var hash='',n=h.indexOf('#');if(n>-1){hash=h.slice(n);h=h.slice(0,n)}as[i].setAttribute('href',h.split('?')[0]+'?brand='+b+hash)}}
+function title(b){var t=root.getAttribute('data-page-title');if(t)document.title=t+' - '+names[b]}
+function set(b,write){if(!names[b])return;root.setAttribute('data-brand',b);links(b);title(b);if(write){try{var u=new URL(location.href);u.searchParams.set('brand',b);history.replaceState(null,'',u)}catch(e){}}}
+window.addEventListener('message',function(e){var d=e&&e.data;if(d&&d.type==='set-brand')set(d.brand,true)});
+window.__setBrand=function(b){set(b,true)};
+if(names[q])set(q,false);else title(root.getAttribute('data-brand'));
+try{if(window.parent!==window)window.parent.postMessage({type:'brand-ready',brand:root.getAttribute('data-brand')},'*')}catch(e){}
+})()</script>
+<script>(function(){
+var items=document.querySelectorAll('.dd-item.has-dd');
+var canHover=function(){return window.innerWidth>760&&window.matchMedia&&window.matchMedia('(hover:hover) and (pointer:fine)').matches};
+function closeAll(except){items.forEach(function(it){if(it===except)return;it.classList.remove('open');var b=it.querySelector('.dd-toggle');if(b)b.setAttribute('aria-expanded','false')})}
+function keepInView(menu){
+  menu.style.left='';menu.style.right='';
+  var r=menu.getBoundingClientRect();
+  if(r.right>window.innerWidth-8){menu.style.left='auto';menu.style.right='0';r=menu.getBoundingClientRect()}
+  if(r.left<8){menu.style.left=(8-menu.parentElement.getBoundingClientRect().left)+'px';menu.style.right='auto'}
+}
+function openItem(it,btn,menu){closeAll(it);it.classList.add('open');btn.setAttribute('aria-expanded','true');keepInView(menu)}
+items.forEach(function(it){
+  var btn=it.querySelector('.dd-toggle'),menu=it.querySelector('.dd-menu');
+  if(!btn||!menu)return;
+  btn.addEventListener('click',function(e){
+    e.preventDefault();e.stopPropagation();
+    if(it.classList.contains('open')&&Date.now()-(it._hoverAt||0)>350){closeAll(null)}
+    else{openItem(it,btn,menu)}
+  });
+  it.addEventListener('mouseenter',function(){if(canHover()){it._hoverAt=Date.now();openItem(it,btn,menu)}});
+  it.addEventListener('mouseleave',function(){if(canHover()){it.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
+});
+document.addEventListener('click',function(){closeAll(null)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll(null);if(document.activeElement&&document.activeElement.blur)document.activeElement.blur()}});
+})()</script>
+<script src="../../assets/switcher.js"></script>
+</body>
+</html>

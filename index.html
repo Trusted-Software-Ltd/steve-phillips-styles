@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Steve Phillips - Website Options</title>
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  :root{--bg:#f5f5f3;--card:#ffffff;--ink:#111113;--sub:#4d4d54;--line:#ddddd8;--dark:#111113;--dark2:#232329}
+  html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:400 16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+  header{background:var(--card);border-bottom:1px solid var(--line);padding:28px 0 24px}
+  .head-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px 28px}
+  h1{margin:0 0 8px;font-size:28px;line-height:1.15;letter-spacing:-.02em;font-weight:700}
+  .intro{margin:0;max-width:660px;color:var(--sub);font-size:15.5px}
+
+  .brand-pick{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .brand-pick span{font-size:13px;color:var(--sub);font-weight:600}
+  .seg{display:inline-flex;border:1px solid var(--line);background:var(--bg);padding:3px;gap:3px}
+  .seg button{border:0;background:transparent;color:var(--sub);font:600 13px/1 inherit;padding:8px 12px;cursor:pointer}
+  .seg button[aria-pressed="true"]{background:var(--dark);color:#fff}
+
+  main{padding:36px 0 64px}
+  .sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin:0 0 16px}
+  .sec-k{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--sub);margin:0}
+  h2{margin:0;font-size:21px;line-height:1.25;letter-spacing:-.01em}
+
+  /* Section 1: Separate Original Baseline */
+  .orig-wrap{margin-bottom:46px;padding-bottom:42px;border-bottom:2px solid var(--line)}
+  .orig-card{display:grid;grid-template-columns:380px minmax(0,1fr);background:var(--card);border:1px solid var(--line)}
+  .orig-card .thumb{display:block;background:#0d0d0f;line-height:0;border-right:1px solid var(--line);overflow:hidden}
+  .orig-card .thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
+  .orig-body{padding:26px 28px;display:flex;flex-direction:column;justify-content:center}
+  .badge{display:inline-block;align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;background:#ecece8;color:var(--ink);margin-bottom:12px}
+  .orig-body h3{margin:0 0 10px;font-size:21px;line-height:1.2}
+  .orig-body p{margin:0 0 20px;color:var(--sub);max-width:560px;font-size:15px}
+
+  /* Section 2: Separate 5 Variations */
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+  .card{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+  .card .thumb{display:block;background:#0d0d0f;line-height:0;border-bottom:1px solid var(--line);aspect-ratio:16/10;overflow:hidden}
+  .card .thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .25s ease}
+  .card:hover .thumb img{transform:scale(1.015)}
+  .card-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+  .card-head{display:flex;align-items:baseline;gap:12px;margin:0 0 10px}
+  .num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;background:var(--dark);color:#fff;font-size:14px;font-weight:700;flex:none}
+  .card h3{margin:0;font-size:20px;line-height:1.2}
+  .card h3 a{text-decoration:none}
+  .card h3 a:hover{text-decoration:underline}
+  .note{margin:0 0 22px;color:var(--sub);font-size:15px;flex:1}
+
+  .actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 16px;font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--dark);cursor:pointer;line-height:1}
+  .btn.primary{background:var(--dark);color:#fff}
+  .btn.primary:hover{background:var(--dark2);border-color:var(--dark2)}
+  .btn.ghost{background:transparent;color:var(--ink);border-color:#c8c8c2}
+  .btn.ghost:hover{border-color:var(--dark)}
+
+  footer{border-top:1px solid var(--line);padding:22px 0 36px;color:var(--sub);font-size:14px}
+  footer p{margin:0}
+
+  @media (max-width:860px){
+    .orig-card{grid-template-columns:1fr}
+    .orig-card .thumb{border-right:0;border-bottom:1px solid var(--line);aspect-ratio:16/10}
+    .grid{grid-template-columns:1fr}
+  }
+  @media (max-width:520px){
+    .wrap{padding:0 16px}
+    header{padding:20px 0 18px}
+    h1{font-size:23px}
+    .orig-body,.card-body{padding:18px 18px 20px}
+    .actions .btn{flex:1 1 auto}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap head-row">
+    <div>
+      <h1>Steve Phillips - Website Options</h1>
+      <p class="intro">Open your original site or any of the five variations below to browse the full working websites, including every dropdown menu, showroom make, car profile, and page.</p>
+    </div>
+    <div class="brand-pick" role="group" aria-label="Show variations under">
+      <span>Show variations as:</span>
+      <div class="seg">
+        <button type="button" data-brand="wickedkit" aria-pressed="true">Wicked Kit</button>
+        <button type="button" data-brand="steve" aria-pressed="false">Steve Phillips</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="orig-wrap" aria-labelledby="orig-h">
+    <div class="sec-head">
+      <div>
+        <p class="sec-k">Starting point</p>
+        <h2 id="orig-h">Your Original Site</h2>
+      </div>
+    </div>
+    <article class="orig-card">
+      <a class="thumb" href="original/index.html">
+        <img src="img/original.jpg" width="640" height="400" alt="Preview of your original Wickedkit site">
+      </a>
+      <div class="orig-body">
+        <span class="badge">Reference baseline</span>
+        <h3>Current Wickedkit staging site</h3>
+        <p>A full navigable copy of your original site with the black 759px console, original dropdown menus, all 40 showroom listings, and untouched copy so you can compare it directly against each variation.</p>
+        <div class="actions">
+          <a class="btn primary" href="original/index.html">Open original site &rarr;</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section aria-labelledby="vars-h">
+    <div class="sec-head">
+      <div>
+        <p class="sec-k">Pick a variation to browse</p>
+        <h2 id="vars-h">Five Variations</h2>
+      </div>
+    </div>
+    <div class="grid">
+<article class="card">
+  <a class="thumb" data-live="live/1-restored/index.html" href="live/1-restored/index.html">
+    <img src="img/1-restored.jpg" width="640" height="400" alt="Preview of 1. Restored" loading="lazy">
+  </a>
+  <div class="card-body">
+    <div class="card-head">
+      <span class="num">1</span>
+      <h3><a data-live="live/1-restored/index.html" href="live/1-restored/index.html">Restored</a></h3>
+    </div>
+    <p class="note">Your exact 759px black console, weave background, photo strips, dropdown menus and marque badges - rebuilt sharp for phones and modern screens.</p>
+    <div class="actions">
+      <a class="btn primary" data-live="live/1-restored/index.html" href="live/1-restored/index.html">Open &amp; browse site &rarr;</a>
+      <a class="btn ghost" href="https://wa.me/447378276560?text=Hi%2C%20it's%20Steve.%20I%20like%201.%20Restored." target="_blank" rel="noopener">Choose 1</a>
+    </div>
+  </div>
+</article>
+<article class="card">
+  <a class="thumb" data-live="live/2-opened-up/index.html" href="live/2-opened-up/index.html">
+    <img src="img/2-opened-up.jpg" width="640" height="400" alt="Preview of 2. Opened up" loading="lazy">
+  </a>
+  <div class="card-body">
+    <div class="card-head">
+      <span class="num">2</span>
+      <h3><a data-live="live/2-opened-up/index.html" href="live/2-opened-up/index.html">Opened up</a></h3>
+    </div>
+    <p class="note">Every part of your site let out of the narrow box onto a full-width black page, with today’s cars shown large and What We Do as seven numbered steps.</p>
+    <div class="actions">
+      <a class="btn primary" data-live="live/2-opened-up/index.html" href="live/2-opened-up/index.html">Open &amp; browse site &rarr;</a>
+      <a class="btn ghost" href="https://wa.me/447378276560?text=Hi%2C%20it's%20Steve.%20I%20like%202.%20Opened%20up." target="_blank" rel="noopener">Choose 2</a>
+    </div>
+  </div>
+</article>
+<article class="card">
+  <a class="thumb" data-live="live/3-whats-the-word/index.html" href="live/3-whats-the-word/index.html">
+    <img src="img/3-whats-the-word.jpg" width="640" height="400" alt="Preview of 3. What’s the word" loading="lazy">
+  </a>
+  <div class="card-body">
+    <div class="card-head">
+      <span class="num">3</span>
+      <h3><a data-live="live/3-whats-the-word/index.html" href="live/3-whats-the-word/index.html">What’s the word</a></h3>
+    </div>
+    <p class="note">Opens with John Barker’s evo feature set like a magazine page on black, then turns onto crisp white classifieds for your showroom stock.</p>
+    <div class="actions">
+      <a class="btn primary" data-live="live/3-whats-the-word/index.html" href="live/3-whats-the-word/index.html">Open &amp; browse site &rarr;</a>
+      <a class="btn ghost" href="https://wa.me/447378276560?text=Hi%2C%20it's%20Steve.%20I%20like%203.%20What%E2%80%99s%20the%20word." target="_blank" rel="noopener">Choose 3</a>
+    </div>
+  </div>
+</article>
+<article class="card">
+  <a class="thumb" data-live="live/4-the-album/index.html" href="live/4-the-album/index.html">
+    <img src="img/4-the-album.jpg" width="640" height="400" alt="Preview of 4. The album" loading="lazy">
+  </a>
+  <div class="card-body">
+    <div class="card-head">
+      <span class="num">4</span>
+      <h3><a data-live="live/4-the-album/index.html" href="live/4-the-album/index.html">The album</a></h3>
+    </div>
+    <p class="note">Forty years of your photographs mounted as numbered album spreads from Coppull Motors to Standish today, finishing at your showroom.</p>
+    <div class="actions">
+      <a class="btn primary" data-live="live/4-the-album/index.html" href="live/4-the-album/index.html">Open &amp; browse site &rarr;</a>
+      <a class="btn ghost" href="https://wa.me/447378276560?text=Hi%2C%20it's%20Steve.%20I%20like%204.%20The%20album." target="_blank" rel="noopener">Choose 4</a>
+    </div>
+  </div>
+</article>
+<article class="card">
+  <a class="thumb" data-live="live/5-the-catalogue/index.html" href="live/5-the-catalogue/index.html">
+    <img src="img/5-the-catalogue.jpg" width="640" height="400" alt="Preview of 5. The catalogue" loading="lazy">
+  </a>
+  <div class="card-body">
+    <div class="card-head">
+      <span class="num">5</span>
+      <h3><a data-live="live/5-the-catalogue/index.html" href="live/5-the-catalogue/index.html">The catalogue</a></h3>
+    </div>
+    <p class="note">A bright white late-1990s Japanese sales brochure with hairline spec tables, wide italic headings, your prints kept sharp, and one touch of red.</p>
+    <div class="actions">
+      <a class="btn primary" data-live="live/5-the-catalogue/index.html" href="live/5-the-catalogue/index.html">Open &amp; browse site &rarr;</a>
+      <a class="btn ghost" href="https://wa.me/447378276560?text=Hi%2C%20it's%20Steve.%20I%20like%205.%20The%20catalogue." target="_blank" rel="noopener">Choose 5</a>
+    </div>
+  </div>
+</article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Every site opens full-screen with working dropdown menus and a slim bar at the top to switch between Original and Variations 1 to 5 on the same page.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var brand = new URLSearchParams(location.search).get('brand') === 'steve' ? 'steve' : 'wickedkit';
+  function apply(b) {
+    brand = b;
+    document.querySelectorAll('.seg button').forEach(function (btn) {
+      btn.setAttribute('aria-pressed', String(btn.getAttribute('data-brand') === b));
+    });
+    document.querySelectorAll('a[data-live]').forEach(function (a) {
+      var base = a.getAttribute('data-live');
+      a.setAttribute('href', b === 'steve' ? base + '?brand=steve' : base);
+    });
+  }
+  document.querySelectorAll('.seg button').forEach(function (btn) {
+    btn.addEventListener('click', function () { apply(btn.getAttribute('data-brand')); });
+  });
+  apply(brand);
+})();
+</script>
+</body>
+</html>
