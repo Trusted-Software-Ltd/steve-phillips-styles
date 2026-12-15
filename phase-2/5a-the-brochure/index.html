@@ -1,11 +1,12 @@
 <!doctype html>
-<html lang="en-GB">
+<html lang="en-GB" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#ffffff">
 <title>Home - Wicked Kit</title>
+<script>(function(){try{var q=new URLSearchParams(location.search).get('theme');var s=sessionStorage.getItem('wk_p2_theme');var t=(q==='dark'||q==='light')?q:((s==='dark'||s==='light')?s:'light');document.documentElement.setAttribute('data-theme',t);sessionStorage.setItem('wk_p2_theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Archivo+Narrow:wght@500;600&display=swap">
@@ -218,6 +219,18 @@ table.spec{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.45
   .prof-tabs li{border-left:0;border-top:1px solid var(--hair);padding:12px 0}
   .prof-tabs li:first-child{border-top:0}
 }
+
+/* ---- Hand-tuned Dark Mode (5A: deep graphite brochure, crisp hairlines, red Ring Steve pop) ---- */
+html[data-theme="dark"]{--ink:#f2f4f6;--text:#d7dce0;--grey:#9ba5ae;--hair:#2c3238;--tint:#15181c;--red:#d0111b}
+html[data-theme="dark"] body{background:#0c0e10}
+html[data-theme="dark"] .mast{background:#0c0e10}
+html[data-theme="dark"] .band{background:#000;border-top:1px solid #24292e;border-bottom:1px solid #24292e}
+html[data-theme="dark"] .dd-menu{background:#14171b;border-color:#3a424b;box-shadow:0 16px 36px rgba(0,0,0,.6)}
+html[data-theme="dark"] .dd-sub:hover,html[data-theme="dark"] .dd-sub[aria-current="page"]{background:#222830;color:#fff}
+html[data-theme="dark"] .make-tabs a:hover,html[data-theme="dark"] .make-tabs a[aria-current="page"]{background:#f2f4f6;color:#0c0e10;border-color:#f2f4f6}
+html[data-theme="dark"] .gal-grid button{background:#15181c}
+html[data-theme="dark"] .hist-fig img,html[data-theme="dark"] .wwd-step figure img{background:#fff;border-color:#fff}
+html[data-theme="dark"] img[src*="bimta"],html[data-theme="dark"] img[src*="first_national"]{background:#fff;padding:6px;border:0}
 
 </style>
 </head>

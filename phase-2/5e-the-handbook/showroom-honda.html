@@ -1,11 +1,12 @@
 <!doctype html>
-<html lang="en-GB">
+<html lang="en-GB" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#eceff0">
 <title>Showroom - Honda - Wicked Kit</title>
+<script>(function(){try{var q=new URLSearchParams(location.search).get('theme');var s=sessionStorage.getItem('wk_p2_theme');var t=(q==='dark'||q==='light')?q:((s==='dark'||s==='light')?s:'light');document.documentElement.setAttribute('data-theme',t);sessionStorage.setItem('wk_p2_theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap">
@@ -142,6 +143,20 @@ h1,h2,h3{font-family:var(--cond);font-weight:700;text-transform:uppercase;letter
   .ref-tbl,.ref-tbl tbody,.ref-tbl tr,.ref-tbl td{display:block;width:100%}
   .ref-tbl thead{display:none}
 }
+
+/* ---- Hand-tuned Dark Mode (5E: workshop blueprint slate + light technical blue) ---- */
+html[data-theme="dark"]{--bg:#0f151c;--paper:#161f29;--ink:#e9eff5;--sub:#9cb0c4;--line:#36485c;--soft:#253342;--blue:#6cb0f5}
+html[data-theme="dark"] body{background:var(--bg);color:var(--ink)}
+html[data-theme="dark"] .sec-tabs,html[data-theme="dark"] .fig-card-hd,html[data-theme="dark"] .ref-tbl thead th{background:#1c2835}
+html[data-theme="dark"] .dd-link[aria-current="page"],html[data-theme="dark"] .dd-toggle[data-active="true"],
+html[data-theme="dark"] .make-bar a[aria-current="page"],html[data-theme="dark"] .make-bar a:hover{background:#e9eff5;color:#0f151c}
+html[data-theme="dark"] .dd-sub:hover,html[data-theme="dark"] .dd-sub[aria-current="page"]{background:#223142;color:#fff}
+html[data-theme="dark"] .toc a:hover{background:#202d3b}
+html[data-theme="dark"] .call-box{background:var(--blue);color:#0b1118}
+html[data-theme="dark"] .call-box span{color:#182636}
+html[data-theme="dark"] .pin,html[data-theme="dark"] .call-key .kn{background:#1d4f8c;color:#fff}
+html[data-theme="dark"] .box[style*="background:#fff"],html[data-theme="dark"] blockquote[style*="background:#fff"]{background:#101720!important;color:var(--ink)}
+html[data-theme="dark"] img[src*="bimta"],html[data-theme="dark"] img[src*="first_national"]{background:#fff;padding:6px}
 
 </style>
 </head>

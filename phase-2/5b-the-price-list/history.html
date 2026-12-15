@@ -1,11 +1,12 @@
 <!doctype html>
-<html lang="en-GB">
+<html lang="en-GB" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#f6f7f7">
 <title>History - Wicked Kit</title>
+<script>(function(){try{var q=new URLSearchParams(location.search).get('theme');var s=sessionStorage.getItem('wk_p2_theme');var t=(q==='dark'||q==='light')?q:((s==='dark'||s==='light')?s:'light');document.documentElement.setAttribute('data-theme',t);sessionStorage.setItem('wk_p2_theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Sofia+Sans+Extra+Condensed:wght@600;700;800&family=Sofia+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
@@ -194,6 +195,35 @@ h1,h2,h3{font-family:var(--cond);font-weight:800;text-transform:uppercase;letter
   .ytbl thead{display:none}
   .ytbl .pic{width:100%}
 }
+
+/* ---- Hand-tuned Dark Mode (5B: charcoal rally timing board + yellow active row) ---- */
+html[data-theme="dark"]{--bg:#101214;--ink:#f2f4f5;--sub:#a1a8ae;--line:#32383e;--soft:#262b30;--yel:#ffd400}
+html[data-theme="dark"] body{background:var(--bg);color:var(--ink)}
+html[data-theme="dark"] .nav-bar,html[data-theme="dark"] .pl-row,html[data-theme="dark"] .pl-preview,
+html[data-theme="dark"] .home-foot-strip,html[data-theme="dark"] .make-pills a,html[data-theme="dark"] .mk-row,
+html[data-theme="dark"] .ctbl,html[data-theme="dark"] .car-main-pic,html[data-theme="dark"] .gal3 button,
+html[data-theme="dark"] .car-copy,html[data-theme="dark"] .feat-tbl,html[data-theme="dark"] .ytbl,
+html[data-theme="dark"] .chk-list,html[data-theme="dark"] .chk-detail,html[data-theme="dark"] .word-narrow,
+html[data-theme="dark"] .cmp-tbl,html[data-theme="dark"] .prof-story,html[data-theme="dark"] .fin-row,
+html[data-theme="dark"] .dir-grid,html[data-theme="dark"] .foot{background:#171a1d;color:var(--ink)}
+html[data-theme="dark"] .dd-menu{background:#171a1d;border-color:#454c54;box-shadow:0 16px 34px rgba(0,0,0,.65)}
+html[data-theme="dark"] .dd-link:hover,html[data-theme="dark"] .dd-toggle:hover{background:#22262b}
+html[data-theme="dark"] .dd-link[aria-current="page"],html[data-theme="dark"] .dd-toggle[data-active="true"],
+html[data-theme="dark"] .dd-sub:hover,html[data-theme="dark"] .dd-sub[aria-current="page"],
+html[data-theme="dark"] .pl-row:hover,html[data-theme="dark"] .pl-row[data-active="true"],
+html[data-theme="dark"] .make-pills a[aria-current="page"],html[data-theme="dark"] .make-pills a:hover,
+html[data-theme="dark"] .cmp-tbl tr[data-cur="true"],html[data-theme="dark"] .chk-list a:hover,
+html[data-theme="dark"] .dir-tel{background:var(--yel)!important;color:#111!important}
+html[data-theme="dark"] .pl-row:hover .pl-yr,html[data-theme="dark"] .pl-row:hover .pl-mi,html[data-theme="dark"] .pl-row:hover .pl-gb,
+html[data-theme="dark"] .pl-row[data-active="true"] .pl-yr,html[data-theme="dark"] .pl-row[data-active="true"] .pl-mi,html[data-theme="dark"] .pl-row[data-active="true"] .pl-gb,
+html[data-theme="dark"] .cmp-tbl tr[data-cur="true"] a{color:#111!important}
+html[data-theme="dark"] .mk-row:hover{background:#242214}
+html[data-theme="dark"] .pl-btn{background:var(--yel);color:#111}
+html[data-theme="dark"] .pl-btn:hover{background:#ffe14a}
+html[data-theme="dark"] .ctbl th{background:#121518;color:var(--sub)}
+html[data-theme="dark"] .mk-head,html[data-theme="dark"] .ytbl thead th,html[data-theme="dark"] .cmp-tbl thead th{background:#000;color:#fff}
+html[data-theme="dark"] .prof-story blockquote{background:#121518!important;color:var(--ink)}
+html[data-theme="dark"] img[src*="bimta"],html[data-theme="dark"] img[src*="first_national"]{background:#fff;padding:5px}
 
 </style>
 </head>

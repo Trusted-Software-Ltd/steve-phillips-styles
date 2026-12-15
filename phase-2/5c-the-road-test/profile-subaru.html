@@ -1,11 +1,12 @@
 <!doctype html>
-<html lang="en-GB">
+<html lang="en-GB" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#ffffff">
 <title>Subaru - Impreza WRX STi - Wicked Kit</title>
+<script>(function(){try{var q=new URLSearchParams(location.search).get('theme');var s=sessionStorage.getItem('wk_p2_theme');var t=(q==='dark'||q==='light')?q:((s==='dark'||s==='light')?s:'light');document.documentElement.setAttribute('data-theme',t);sessionStorage.setItem('wk_p2_theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&family=Archivo+Narrow:wght@500;600;700&display=swap">
@@ -150,6 +151,13 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;color:var(--ink);margin:0;lett
   .notes-grid,.data-grid{grid-template-columns:1fr}
   .mag3{columns:1;text-align:left}
 }
+
+/* ---- Hand-tuned Dark Mode (5C: warm charcoal book paper, cream serif, lifted oxblood drop caps) ---- */
+html[data-theme="dark"]{--ink:#eee9e0;--sub:#ada59a;--rule:#2f2b27;--ox:#d94e5e}
+html[data-theme="dark"] body{background:#121110;color:var(--ink)}
+html[data-theme="dark"] .dd-menu{background:#1b1917;border-color:#3a3530;box-shadow:0 16px 36px rgba(0,0,0,.65)}
+html[data-theme="dark"] .dd-sub:hover,html[data-theme="dark"] .dd-sub[aria-current="page"]{background:#272320;color:#fff}
+html[data-theme="dark"] img[src*="bimta"],html[data-theme="dark"] img[src*="first_national"]{background:#fff;padding:6px}
 
 </style>
 </head>
