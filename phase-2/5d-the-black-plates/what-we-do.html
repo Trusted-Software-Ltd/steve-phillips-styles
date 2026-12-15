@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#000000">
+<title>What We Do - Wicked Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}html,body{margin:0;padding:0;overflow-x:clip}img{max-width:100%;height:auto}
+
+.dd-nav{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center}
+.dd-item{position:relative}
+.dd-toggle{font:inherit;color:inherit;background:transparent;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.dd-caret{font-size:.78em;opacity:.82;line-height:1}
+.dd-menu{display:none;position:absolute;top:100%;left:0;min-width:188px;list-style:none;margin:0;padding:6px 0;z-index:1200}
+.dd-item.open>.dd-menu{display:block}
+.dd-sub{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 15px;text-decoration:none;white-space:nowrap}
+@media(max-width:680px){.dd-menu{min-width:168px;max-width:calc(100vw - 24px)}}
+
+
+:root{--k:#000000;--w:#ffffff;--ink:#111111;--sub:#525252;--wsub:#b5b5b5;
+  --wide:"Michroma","Eurostile Extended","Microgramma D Extended",sans-serif;
+  --sans:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif}
+body{background:var(--w);color:var(--ink);font:400 16px/1.64 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+p{margin:0 0 1em}
+p:last-child{margin-bottom:0}
+figure{margin:0}
+h1,h2,h3{font-family:var(--wide);font-style:italic;font-weight:400;margin:0;letter-spacing:.005em}
+.in{max-width:1320px;margin:0 auto;padding:0 36px}
+.k-band{background:var(--k);color:var(--w)}
+.w-band{background:var(--w);color:var(--ink)}
+
+/* ---- masthead: larger cat on solid black, zero borders ---- */
+.mast{background:var(--k);color:var(--w)}
+.mast .in{display:flex;align-items:center;justify-content:space-between;gap:28px;padding-top:20px;padding-bottom:20px;flex-wrap:wrap}
+.brand{display:block;line-height:0;text-decoration:none}
+.dd-nav{gap:4px 26px}
+.dd-link,.dd-toggle{display:inline-flex;align-items:center;height:40px;font:italic 400 11.5px/1 var(--wide);text-transform:uppercase;color:#d8d8d8;text-decoration:none;padding:0 2px}
+.dd-link:hover,.dd-toggle:hover,.dd-link[aria-current="page"],.dd-toggle[data-active="true"]{color:#fff}
+.dd-link[aria-current="page"],.dd-toggle[data-active="true"]{text-decoration:underline;text-underline-offset:7px}
+.dd-menu{background:#121212;box-shadow:0 18px 36px rgba(0,0,0,.65);min-width:196px}
+.dd-sub{font:500 14px/1.35 var(--sans);color:#e4e4e4;padding:10px 16px;text-decoration:none}
+.dd-sub:hover,.dd-sub[aria-current="page"]{background:#242424;color:#fff}
+.mast-tel{font:italic 400 15px/1 var(--wide);color:#fff;text-decoration:none;white-space:nowrap}
+
+/* ---- Home: 4x3 contact sheet on solid black with crisp white caption strip ---- */
+.sheet-head{padding:34px 0 22px;display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap}
+.sheet-head h1{font-size:clamp(24px,3.2vw,40px);color:#fff}
+.sheet-head p{font-size:15px;color:var(--wsub);margin:0}
+.contact-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;padding-bottom:54px}
+.plate-card{display:flex;flex-direction:column;text-decoration:none;background:var(--w);color:var(--ink)}
+.plate-card .pimg{background:#0a0a0a;line-height:0;overflow:hidden}
+.plate-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .25s ease}
+.plate-card:hover img{transform:scale(1.02)}
+.plate-cap{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.plate-cap h2{font-size:12.5px;line-height:1.35}
+.plate-cap .pr{font:italic 400 14px/1.2 var(--wide);margin-top:auto;padding-top:6px}
+.plate-cap .meta{font-size:12.5px;color:var(--sub)}
+
+.home-white{padding:56px 0}
+.hw-grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:36px 56px;align-items:center}
+.hw-quote{font:italic 400 clamp(22px,2.5vw,32px)/1.35 var(--wide);margin-bottom:18px}
+
+/* ---- Showroom: white margin rail for makes + black 2-up gallery ---- */
+.sh-wrap{display:grid;grid-template-columns:220px minmax(0,1fr)}
+.sh-rail{background:var(--w);color:var(--ink);padding:40px 26px}
+.sh-rail h1{font-size:20px;margin-bottom:22px}
+.sh-rail ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.sh-rail a{text-decoration:none;font:600 14.5px/1.3 var(--sans);color:var(--sub)}
+.sh-rail a[aria-current="page"],.sh-rail a:hover{color:var(--ink);text-decoration:underline}
+.sh-gallery{background:var(--k);padding:40px 36px 56px}
+.sh-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,620px));gap:32px}
+.sh-card{background:var(--w);color:var(--ink);text-decoration:none;display:flex;flex-direction:column}
+.sh-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.sh-card-cap{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.sh-card-top{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+.sh-card-top h2{font-size:16px}
+.sh-card-top span{font:italic 400 18px/1 var(--wide)}
+
+/* ---- Car detail: every photo on its own black plate (up to 800px), then ONE white sheet ---- */
+.car-plate{background:var(--k);color:var(--w);padding:38px 0 42px;text-align:center}
+.car-plate + .car-plate{padding-top:0}
+.car-plate-head{max-width:800px;margin:0 auto 24px;display:flex;justify-content:space-between;align-items:baseline;gap:16px;text-align:left;flex-wrap:wrap}
+.car-plate-head h1{font-size:clamp(22px,3vw,34px);color:#fff}
+.car-plate-head .pr{font:italic 400 clamp(22px,2.8vw,32px)/1 var(--wide);color:#fff}
+.car-plate-tel{max-width:800px;margin:14px auto 0;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:14px;color:var(--wsub);flex-wrap:wrap}
+.car-plate-tel a{color:#fff;font:italic 400 15px/1 var(--wide);text-decoration:none}
+.car-plate figure{max-width:800px;margin:0 auto}
+.car-plate figure img{display:block;width:100%;margin:0 auto}
+.car-plate figcaption{font-size:12.5px;color:#8e8e8e;margin-top:10px;text-align:right}
+
+.car-sheet{background:var(--w);color:var(--ink);padding:56px 0}
+.cs-grid{display:grid;grid-template-columns:340px minmax(0,1fr);gap:36px 56px;align-items:start}
+.cs-facts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.cs-facts li{display:flex;justify-content:space-between;gap:14px;font-size:15px}
+.cs-facts span{color:var(--sub)}
+.cs-facts b{font-weight:600;text-align:right}
+.cs-call{display:block;background:var(--k);color:var(--w);text-decoration:none;text-align:center;padding:18px 20px;margin-top:26px;font:italic 400 18px/1.2 var(--wide)}
+.cs-call:hover{background:#222}
+.cs-feats{columns:2;column-gap:28px;list-style:none;padding:24px 0 0;margin:0;font-size:14.5px;color:var(--sub)}
+.cs-feats li{padding:3px 0}
+
+/* ---- History: native prints mounted in wide black surrounds + white reading bands ---- */
+.hist-plate{background:var(--k);padding:42px 24px;text-align:center}
+.hist-plate img{display:inline-block}
+.hist-plate figcaption{color:var(--wsub);font-size:13.5px;margin-top:14px}
+.hist-text{background:var(--w);color:var(--ink);padding:40px 0}
+.hist-text .in{max-width:780px}
+.hist-text h2{font-size:24px;margin-bottom:16px}
+
+/* ---- What We Do: alternating black and white bands ---- */
+.wwd-band{padding:44px 0}
+.wwd-band .in{display:grid;grid-template-columns:360px minmax(0,1fr);gap:28px 52px;align-items:center}
+.wwd-band h2{font-size:19px;margin-bottom:12px}
+
+/* ---- What's The Word & Contact 50/50 black/white split ---- */
+.split50{display:grid;grid-template-columns:1fr 1fr;min-height:520px}
+.split50 .half-k{background:var(--k);color:var(--w);padding:56px 48px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.split50 .half-w{background:var(--w);color:var(--ink);padding:56px 48px;display:flex;flex-direction:column;justify-content:center}
+
+/* ---- Profiles: cut-outs straight on black ---- */
+.pf-black{background:var(--k);color:var(--w);padding:44px 0 48px;text-align:center}
+.pf-tabs{display:flex;justify-content:center;gap:12px 32px;flex-wrap:wrap;margin-bottom:28px}
+.pf-tabs a{font:italic 400 12px/1 var(--wide);color:var(--wsub);text-decoration:none}
+.pf-tabs a[aria-current="page"],.pf-tabs a:hover{color:#fff;text-decoration:underline;text-underline-offset:6px}
+.pf-white{padding:48px 0}
+.pf-white .in{max-width:800px}
+
+/* ---- Finance: one black plate with white text ---- */
+.fin-plate{background:var(--k);color:var(--w);padding:76px 24px}
+.fin-plate .in{max-width:700px}
+.fin-plate h1{font-size:32px;color:#fff;margin-bottom:22px}
+.fin-plate p{color:#d8d8d8}
+
+.foot{background:var(--k);color:var(--wsub);padding:28px 0 36px;font-size:13.5px}
+.foot .in{display:flex;justify-content:space-between;gap:16px 32px;flex-wrap:wrap}
+.foot a{color:#fff;text-decoration:none}
+
+@media(max-width:1080px){
+  .contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sh-wrap,.cs-grid,.hw-grid,.split50,.wwd-band .in{grid-template-columns:1fr}
+  .sh-rail ul{flex-direction:row;flex-wrap:wrap;gap:8px 18px}
+  .sh-grid2{grid-template-columns:1fr}
+}
+@media(max-width:680px){
+  .in,.sh-gallery,.split50 .half-k,.split50 .half-w{padding-left:18px;padding-right:18px}
+  .contact-grid{grid-template-columns:1fr}
+  .dd-nav{gap:2px 14px}
+  .dd-link,.dd-toggle{font-size:10.5px;height:36px}
+  .cs-feats{columns:1}
+}
+
+</style>
+</head>
+<body>
+<header class="mast"><div class="in">
+  <a class="brand" href="index.html" aria-label="Wicked Kit Home"><img src="../../assets/original/Wickedkit-3-600.png" width="600" height="308" alt="Wicked Kit" style="width:196px;max-width:100%;height:auto"></a>
+  <ul class="dd-nav" role="menubar"><li class="dd-item" role="none"><a class="dd-link" role="menuitem" href="index.html">Home</a></li><li class="dd-item has-dd" data-dd="about" role="none"><button type="button" class="dd-toggle" aria-haspopup="true" aria-expanded="false" data-active="true">About <span class="dd-caret" aria-hidden="true">&#9662;</span></button><ul class="dd-menu" role="menu" aria-label="About"><li role="none"><a class="dd-sub" role="menuitem" href="what-we-do.html" aria-current="page">What We Do</a></li><li role="none"><a class="dd-sub" role="menuitem" href="history.html">History</a></li><li role="none"><a class="dd-sub" role="menuitem" href="whats-the-word.html">What's The Word</a></li><li role="none"><a class="dd-sub" role="menuitem" href="contact.html">Contact Us</a></li></ul></li><li class="dd-item has-dd" data-dd="showroom" role="none"><button type="button" class="dd-toggle" aria-haspopup="true" aria-expanded="false">Showroom <span class="dd-caret" aria-hidden="true">&#9662;</span></button><ul class="dd-menu" role="menu" aria-label="Showroom"><li role="none"><a class="dd-sub" role="menuitem" href="showroom.html">All Stock (12)</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-suzuki.html">Suzuki (5)</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-mazda.html">Mazda (2)</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-lincoln.html">Lincoln (1)</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-peugeot.html">Peugeot (1)</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-honda.html">Honda (1)</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-reliant.html">Reliant (1)</a></li><li role="none"><a class="dd-sub" role="menuitem" href="showroom-toyota.html">Toyota (1)</a></li></ul></li><li class="dd-item has-dd" data-dd="profiles" role="none"><button type="button" class="dd-toggle" aria-haspopup="true" aria-expanded="false">Car Profile <span class="dd-caret" aria-hidden="true">&#9662;</span></button><ul class="dd-menu" role="menu" aria-label="Car Profile"><li role="none"><a class="dd-sub" role="menuitem" href="profile-mitsubishi.html">Mitsubishi</a></li><li role="none"><a class="dd-sub" role="menuitem" href="profile-subaru.html">Subaru</a></li><li role="none"><a class="dd-sub" role="menuitem" href="profile-nissan.html">Nissan</a></li></ul></li><li class="dd-item" role="none"><a class="dd-link" role="menuitem" href="finance.html">Finance</a></li></ul>
+  <a class="mast-tel" href="tel:01942919696">01942 919696</a>
+</div></header>
+<main><section class="w-band" style="padding:44px 0 36px;text-align:center"><div class="in"><h1 style="font-size:34px">What We Do</h1></div></section>
+<section class="k-band wwd-band"><div class="in">
+  <figure style="text-align:center"><img src="../../assets/original/pic15.jpg" width="269" height="163" alt="Steven Phillips in the showroom at Langtree Garage" loading="lazy" style="width:269px;max-width:100%;height:auto"></figure>
+  <div>
+    <h2>01 &middot; Langtree Garage</h2>
+    <p style="color:#d4d4d4">Welcome to the Langtree garage web site and home to the best selection of Wicked Kit.</p><p style="color:#d4d4d4">Here we are an expert team dedicated to the supply and service of the finest Sports and performance cars</p><p style="color:#d4d4d4">20 years of experience and hot hatches brings us right up to date with the latest must have sportscars.</p><p style="color:#d4d4d4">We deal with many popular sports cars including MG, Mini Cooper, Ford RS, BMW coupes however a large amount of our stock is personally sourced from Japan.</p>
+  </div>
+</div></section>
+<section class="w-band wwd-band"><div class="in">
+  <figure style="text-align:center"><img src="../../assets/original/pic17.jpg" width="205" height="155" alt="Steven Phillips with a small convertible in a car yard in Japan" loading="lazy" style="width:205px;max-width:100%;height:auto"></figure>
+  <div>
+    <h2>02 &middot; Japan</h2>
+    <p style="">The reason for this is not purely economic; it is because we feel it’s the best way to find un abused mint examples of small convertibles and the rare Rally replicas like Mitsubishi or Subaru. 50 mph speed limits and strict policing and better roads mean that finding that unmarked example is easier than in the UK.</p>
+  </div>
+</div></section>
+<section class="k-band wwd-band"><div class="in">
+  <figure style="text-align:center"><img src="../../assets/original/pic18.jpg" width="218" height="165" alt="Looking over a white Lancer Evolution in Japan" loading="lazy" style="width:218px;max-width:100%;height:auto"></figure>
+  <div>
+    <h2>03 &middot; Hand Picked</h2>
+    <p style="color:#d4d4d4">Yes really! You wouldn’t expect to buy a used car without seeing it and we agree so in order to find the best we travel to Japan, All our cars are bought from reliable sources and not via the internet or from a dockyard, this way you can be assured that myself or a member of my staff has seen and touched the vehicle before we purchase it.</p><p style="color:#d4d4d4">Every vehicle is meticulously examined for signs of damage or abuse, checking its service history and only selecting the vehicles that we believe will give trouble free motoring to its new owner.</p>
+  </div>
+</div></section>
+<section class="w-band wwd-band"><div class="in">
+  <figure style="text-align:center"><img src="../../assets/original/pic20.jpg" width="217" height="164" alt="Steven Phillips with a silver Lancer Evolution VII in Japan" loading="lazy" style="width:217px;max-width:100%;height:auto"></figure>
+  <div>
+    <h2>04 &middot; Shipping</h2>
+    <p style="">After purchase and careful shipping back to the UK we must then ensure that the vehicle will comply with all the EU regulations before it can be registered.</p>
+  </div>
+</div></section>
+<section class="k-band wwd-band"><div class="in">
+  <figure style="text-align:center"><img src="../../assets/original/pic21.jpg" width="206" height="156" alt="Test paperwork with a ruler and a calculator" loading="lazy" style="width:206px;max-width:100%;height:auto"></figure>
+  <div>
+    <h2>05 &middot; SVA</h2>
+    <p style="color:#d4d4d4">This involves a ministry of transport test or SVA. Certain items must be changed or modified but after preparing hundreds of vehicles you can be assured that we will prepare the car meticulously to ensure it goes seamlessly through the process.</p>
+  </div>
+</div></section>
+<section class="w-band wwd-band"><div class="in">
+  <figure style="text-align:center"><img src="../../assets/original/pic22.jpg" width="271" height="147" alt="Lancer Evolutions and Imprezas in the showroom" loading="lazy" style="width:271px;max-width:100%;height:auto"></figure>
+  <div>
+    <h2>06 &middot; Valet</h2>
+    <p style="">After this we professionally valet the vehicle almost to show standards and only when we are completely satisfied with its condition is it offered for sale in our showroom.</p>
+  </div>
+</div></section>
+<section class="k-band wwd-band"><div class="in">
+  <figure style="text-align:center"><img src="../../assets/original/bimta.gif" width="118" height="158" alt="BIMTA Approved" loading="lazy" style="width:118px;max-width:100%;height:auto"></figure>
+  <div>
+    <h2>07 &middot; BIMTA</h2>
+    <p style="color:#d4d4d4">To ensure that the new owner that the car is authentic and is not stolen or damaged or has had its mileage tampered with we can perform the equivalent of a HPI check for the car in Japan and produce a ‘ Certificate of Authenticity’ from motor trade association BIMTA, We are a founder member of BIMTA and abide by there code of practise for more information on this check at <a href="http://www.bimta.co.uk/" rel="noopener">www.bimta.co.uk</a></p>
+  </div>
+</div></section>
+<section class="k-band" style="padding:56px 0;text-align:center"><div class="in" style="max-width:820px">
+  <h2 style="font-size:22px;color:#fff;margin-bottom:16px">Warranty</h2>
+  <p style="color:#d4d4d4">Many of our cars will be sold with the balance of manufacturers warranty but for those that don’t apply we offer a no quibble 12 month 12000 mile bumper to bumper warranty and can offer an extended warranty if requested, this may differ on some older and higher mileage examples but we will make it clear at the time of purchase</p>
+  <p style="font-style:italic;font-size:22px;color:#fff;margin-top:24px">“ Whether you purchase a new car or a used one we promise to try and make your new car purchase a better experience than a new franchise” .</p>
+  <p style="font:italic 400 13px/1 var(--wide);margin-top:14px;color:#b5b5b5">Steven Phillips</p>
+</div></section></main>
+<footer class="foot"><div class="in">
+  <span>Wicked Kit &middot; Standish, near Wigan &middot; Viewing by appointment</span>
+  <span><a href="tel:01942919696">01942 919696</a> &middot; <a href="mailto:stevephillips183@live.co.uk">stevephillips183@live.co.uk</a> &middot; 5D The black plates</span>
+</div></footer>
+<script>(function(){
+var items=document.querySelectorAll('.dd-item.has-dd');
+var canHover=function(){return window.innerWidth>760&&window.matchMedia&&window.matchMedia('(hover:hover) and (pointer:fine)').matches};
+function closeAll(except){items.forEach(function(it){if(it===except)return;it.classList.remove('open');var b=it.querySelector('.dd-toggle');if(b)b.setAttribute('aria-expanded','false')})}
+function keepInView(menu){
+  menu.style.left='';menu.style.right='';
+  var r=menu.getBoundingClientRect();
+  if(r.right>window.innerWidth-8){menu.style.left='auto';menu.style.right='0';r=menu.getBoundingClientRect()}
+  if(r.left<8){menu.style.left=(8-menu.parentElement.getBoundingClientRect().left)+'px';menu.style.right='auto'}
+}
+function openItem(it,btn,menu){closeAll(it);it.classList.add('open');btn.setAttribute('aria-expanded','true');keepInView(menu)}
+items.forEach(function(it){
+  var btn=it.querySelector('.dd-toggle'),menu=it.querySelector('.dd-menu');
+  if(!btn||!menu)return;
+  btn.addEventListener('click',function(e){
+    e.preventDefault();e.stopPropagation();
+    if(it.classList.contains('open')&&Date.now()-(it._hoverAt||0)>350){closeAll(null)}
+    else{openItem(it,btn,menu)}
+  });
+  it.addEventListener('mouseenter',function(){if(canHover()){it._hoverAt=Date.now();openItem(it,btn,menu)}});
+  it.addEventListener('mouseleave',function(){if(canHover()){it.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
+});
+document.addEventListener('click',function(){closeAll(null)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll(null);if(document.activeElement&&document.activeElement.blur)document.activeElement.blur()}});
+})()</script>
+
+<script src="../../assets/switcher-p2.js"></script>
+</body>
+</html>

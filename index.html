@@ -4,203 +4,252 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Steve Phillips - Website Options</title>
+<title>Wicked Kit - Journey to Online</title>
 <style>
   *,*::before,*::after{box-sizing:border-box}
-  :root{--bg:#f5f5f3;--card:#ffffff;--ink:#111113;--sub:#4d4d54;--line:#ddddd8;--dark:#111113;--dark2:#232329}
+  :root{--bg:#f4f4f2;--card:#ffffff;--ink:#111113;--sub:#4d4d54;--line:#dadad5;--dark:#111113;--dark2:#27272d;--ok:#155e34;--ok-bg:#e8f5ed;--ok-bd:#b8dec7}
   html,body{margin:0;padding:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:400 16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
   a{color:inherit}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 
-  header{background:var(--card);border-bottom:1px solid var(--line);padding:28px 0 24px}
-  .head-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px 28px}
-  h1{margin:0 0 8px;font-size:28px;line-height:1.15;letter-spacing:-.02em;font-weight:700}
-  .intro{margin:0;max-width:660px;color:var(--sub);font-size:15.5px}
+  header{background:var(--card);border-bottom:1px solid var(--line);padding:24px 0 20px}
+  .eyebrow{margin:0 0 6px;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sub)}
+  h1{margin:0 0 6px;font-size:clamp(24px,3vw,32px);line-height:1.15;letter-spacing:-.02em;font-weight:700}
+  .lead{margin:0;color:var(--sub);font-size:15.5px;max-width:740px}
 
-  .brand-pick{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-  .brand-pick span{font-size:13px;color:var(--sub);font-weight:600}
-  .seg{display:inline-flex;border:1px solid var(--line);background:var(--bg);padding:3px;gap:3px}
-  .seg button{border:0;background:transparent;color:var(--sub);font:600 13px/1 inherit;padding:8px 12px;cursor:pointer}
-  .seg button[aria-pressed="true"]{background:var(--dark);color:#fff}
+  /* Compact collapsible Journey to Online dropdown bar */
+  .journey-dd{margin:18px 0 24px;background:var(--card);border:1px solid var(--line)}
+  .journey-dd>summary{list-style:none;cursor:pointer;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;user-select:none}
+  .journey-dd>summary::-webkit-details-marker{display:none}
+  .j-pills{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;font-size:13.5px}
+  .j-pill{display:inline-flex;align-items:center;gap:6px;color:var(--sub)}
+  .j-pill.done{color:var(--ink)}
+  .j-pill.done b{color:var(--ok)}
+  .j-pill.now{background:var(--dark);color:#fff;padding:4px 10px;font-weight:600}
+  .j-sep{color:#b5b5ae}
+  .j-btn{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:6px 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);white-space:nowrap}
+  .journey-dd[open]>summary .j-btn{background:var(--dark);color:#fff;border-color:var(--dark)}
+  .j-btn .car{transition:transform .18s ease;display:inline-block}
+  .journey-dd[open]>summary .j-btn .car{transform:rotate(180deg)}
 
-  main{padding:36px 0 64px}
-  .sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin:0 0 16px}
-  .sec-k{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--sub);margin:0}
-  h2{margin:0;font-size:21px;line-height:1.25;letter-spacing:-.01em}
+  .j-body{border-top:1px solid var(--line);padding:18px 20px 20px;background:#fafaf8;display:flex;flex-direction:column;gap:16px}
+  .j-row{background:var(--card);border:1px solid var(--line);padding:14px 18px}
+  .j-row-hd{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .j-row-title{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+  .dot{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:var(--dark);color:#fff;font-size:11px;font-weight:700;flex:none}
+  .dot.ok{background:var(--ok)}
+  .dot.dim{background:#cfcfc8;color:var(--ink)}
+  .j-row p{margin:6px 0 0;font-size:14px;color:var(--sub)}
 
-  /* Section 1: Separate Original Baseline */
-  .orig-wrap{margin-bottom:46px;padding-bottom:42px;border-bottom:2px solid var(--line)}
-  .orig-card{display:grid;grid-template-columns:380px minmax(0,1fr);background:var(--card);border:1px solid var(--line)}
-  .orig-card .thumb{display:block;background:#0d0d0f;line-height:0;border-right:1px solid var(--line);overflow:hidden}
-  .orig-card .thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
-  .orig-body{padding:26px 28px;display:flex;flex-direction:column;justify-content:center}
-  .badge{display:inline-block;align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;background:#ecece8;color:var(--ink);margin-bottom:12px}
-  .orig-body h3{margin:0 0 10px;font-size:21px;line-height:1.2}
-  .orig-body p{margin:0 0 20px;color:var(--sub);max-width:560px;font-size:15px}
+  .picked-banner{margin-top:12px;padding:10px 14px;background:var(--ok-bg);border:1px solid var(--ok-bd);color:var(--ok);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px}
+  .p1-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:12px}
+  .p1-link{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:8px 10px;border:1px solid var(--line);text-decoration:none;font-size:13px;background:var(--bg);line-height:1.2}
+  .p1-link:hover{border-color:var(--dark);background:#fff}
+  .p1-link.picked{background:var(--dark);color:#fff;border-color:var(--dark);font-weight:600}
+  .p1-link .tick{font-size:11px;background:var(--ok);color:#fff;padding:2px 6px;white-space:nowrap;font-weight:700}
+  .p1-link .arr{color:var(--sub)}
 
-  /* Section 2: Separate 5 Variations */
+  /* Phase 2: 5 large cards immediately above the fold */
+  main{padding-bottom:60px}
   .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
   .card{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
-  .card .thumb{display:block;background:#0d0d0f;line-height:0;border-bottom:1px solid var(--line);aspect-ratio:16/10;overflow:hidden}
+  .card .thumb{display:block;background:#111;line-height:0;border-bottom:1px solid var(--line);aspect-ratio:16/10;overflow:hidden}
   .card .thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .25s ease}
   .card:hover .thumb img{transform:scale(1.015)}
-  .card-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
-  .card-head{display:flex;align-items:baseline;gap:12px;margin:0 0 10px}
-  .num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;background:var(--dark);color:#fff;font-size:14px;font-weight:700;flex:none}
-  .card h3{margin:0;font-size:20px;line-height:1.2}
-  .card h3 a{text-decoration:none}
-  .card h3 a:hover{text-decoration:underline}
-  .note{margin:0 0 22px;color:var(--sub);font-size:15px;flex:1}
-
+  .card-body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+  .card-head{display:flex;align-items:baseline;gap:12px;margin:0 0 8px}
+  .code{display:inline-flex;align-items:center;justify-content:center;padding:0 10px;height:26px;background:var(--dark);color:#fff;font-size:13px;font-weight:700;letter-spacing:.04em;flex:none}
+  .card h2{margin:0;font-size:20px;line-height:1.2}
+  .card h2 a{text-decoration:none}
+  .card h2 a:hover{text-decoration:underline}
+  .pitch{margin:0 0 20px;color:var(--sub);font-size:15px;flex:1}
   .actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-  .btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 16px;font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--dark);cursor:pointer;line-height:1}
+  .btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--dark);line-height:1;white-space:nowrap}
   .btn.primary{background:var(--dark);color:#fff}
   .btn.primary:hover{background:var(--dark2);border-color:var(--dark2)}
-  .btn.ghost{background:transparent;color:var(--ink);border-color:#c8c8c2}
+  .btn.ghost{background:transparent;color:var(--ink);border-color:#c6c6c0}
   .btn.ghost:hover{border-color:var(--dark)}
 
-  footer{border-top:1px solid var(--line);padding:22px 0 36px;color:var(--sub);font-size:14px}
+  footer{border-top:1px solid var(--line);padding:20px 0 36px;color:var(--sub);font-size:14px}
   footer p{margin:0}
 
-  @media (max-width:860px){
-    .orig-card{grid-template-columns:1fr}
-    .orig-card .thumb{border-right:0;border-bottom:1px solid var(--line);aspect-ratio:16/10}
-    .grid{grid-template-columns:1fr}
+  @media (max-width:980px){
+    .p1-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (max-width:760px){
+    .grid,.p1-list{grid-template-columns:1fr}
+    .j-sep{display:none}
   }
   @media (max-width:520px){
     .wrap{padding:0 16px}
-    header{padding:20px 0 18px}
-    h1{font-size:23px}
-    .orig-body,.card-body{padding:18px 18px 20px}
+    header{padding:20px 0 16px}
+    .journey-dd>summary{padding:12px 14px}
+    .j-body{padding:14px}
+    .card-body{padding:18px}
     .actions .btn{flex:1 1 auto}
   }
 </style>
 </head>
 <body>
 <header>
-  <div class="wrap head-row">
-    <div>
-      <h1>Steve Phillips - Website Options</h1>
-      <p class="intro">Open your original site or any of the five variations below to browse the full working websites, including every dropdown menu, showroom make, car profile, and page.</p>
-    </div>
-    <div class="brand-pick" role="group" aria-label="Show variations under">
-      <span>Show variations as:</span>
-      <div class="seg">
-        <button type="button" data-brand="wickedkit" aria-pressed="true">Wicked Kit</button>
-        <button type="button" data-brand="steve" aria-pressed="false">Steve Phillips</button>
-      </div>
-    </div>
+  <div class="wrap">
+    <p class="eyebrow">Wicked Kit &middot; Journey to Online</p>
+    <h1>You picked number 5. Here are five ways to finish it.</h1>
+    <p class="lead">Loaded with your real 12 cars and real photographs from Standish - no stand-in pictures. Open any site below and use the top bar to switch between 5A and 5E on the same page.</p>
   </div>
 </header>
 
 <main class="wrap">
-  <section class="orig-wrap" aria-labelledby="orig-h">
-    <div class="sec-head">
-      <div>
-        <p class="sec-k">Starting point</p>
-        <h2 id="orig-h">Your Original Site</h2>
+  <details class="journey-dd">
+    <summary>
+      <div class="j-pills">
+        <span class="j-pill done"><b>&#10003;</b> 01 Original</span>
+        <span class="j-sep">&rarr;</span>
+        <span class="j-pill done"><b>&#10003;</b> 02 Phase 1 (Number 5 picked!)</span>
+        <span class="j-sep">&rarr;</span>
+        <span class="j-pill now">03 Phase 2: 5A-5E (You are here)</span>
+        <span class="j-sep">&rarr;</span>
+        <span class="j-pill">04 Go Live</span>
       </div>
-    </div>
-    <article class="orig-card">
-      <a class="thumb" href="original/index.html">
-        <img src="img/original.jpg" width="640" height="400" alt="Preview of your original Wickedkit site">
-      </a>
-      <div class="orig-body">
-        <span class="badge">Reference baseline</span>
-        <h3>Current Wickedkit staging site</h3>
-        <p>A full navigable copy of your original site with the black 759px console, original dropdown menus, all 40 showroom listings, and untouched copy so you can compare it directly against each variation.</p>
-        <div class="actions">
-          <a class="btn primary" href="original/index.html">Open original site &rarr;</a>
+      <span class="j-btn">Journey &amp; Phase 1 <span class="car">&#9662;</span></span>
+    </summary>
+
+    <div class="j-body">
+      <div class="j-row">
+        <div class="j-row-hd">
+          <div class="j-row-title"><span class="dot ok">&#10003;</span> Step 01 - Your Original Site</div>
+          <a class="btn ghost" href="original/index.html" style="padding:7px 12px;font-size:13px">Open original site &rarr;</a>
+        </div>
+        <p>Your current Wickedkit staging site, kept navigable here as the reference base.</p>
+      </div>
+
+      <div class="j-row">
+        <div class="j-row-hd">
+          <div class="j-row-title"><span class="dot ok">&#10003;</span> Step 02 - Phase 1: First Five Directions</div>
+        </div>
+        <div class="picked-banner">
+          <span><strong>Update - Number 5 picked!</strong> You chose <strong>5. The catalogue</strong> - clean daylight clarity, sharp spec tables, and your prints kept honest. That drives all five Phase 2 builds below.</span>
+          <a href="live/5-the-catalogue/index.html" style="font-weight:700">Revisit Phase 1 #5 &rarr;</a>
+        </div>
+        <div class="p1-list">
+          <a class="p1-link" href="live/1-restored/index.html">
+    <span>1. Restored</span>
+    <span class="arr">&rarr;</span>
+  </a>
+          <a class="p1-link" href="live/2-opened-up/index.html">
+    <span>2. Opened up</span>
+    <span class="arr">&rarr;</span>
+  </a>
+          <a class="p1-link" href="live/3-whats-the-word/index.html">
+    <span>3. What’s the word</span>
+    <span class="arr">&rarr;</span>
+  </a>
+          <a class="p1-link" href="live/4-the-album/index.html">
+    <span>4. The album</span>
+    <span class="arr">&rarr;</span>
+  </a>
+          <a class="p1-link picked" href="live/5-the-catalogue/index.html">
+    <span>5. The catalogue</span>
+    <span class="tick">Number 5 picked &#10003;</span>
+  </a>
         </div>
       </div>
-    </article>
-  </section>
 
-  <section aria-labelledby="vars-h">
-    <div class="sec-head">
-      <div>
-        <p class="sec-k">Pick a variation to browse</p>
-        <h2 id="vars-h">Five Variations</h2>
+      <div class="j-row">
+        <div class="j-row-hd">
+          <div class="j-row-title"><span class="dot">3</span> Step 03 - Phase 2: Five Ways to Finish Number 5 (Current Stage)</div>
+        </div>
+        <p>Five distinct versions of #5 loaded with your real 12 cars and real photographs from Standish.</p>
+      </div>
+
+      <div class="j-row">
+        <div class="j-row-hd">
+          <div class="j-row-title"><span class="dot dim">4</span> Step 04 - Final Build &amp; Go Live (Up next)</div>
+        </div>
+        <p>Pick your favourite from 5A-5E (or mix the parts you like best) and we will finish the details, wire in live stock, and launch.</p>
       </div>
     </div>
+  </details>
+
+  <section aria-label="Phase 2 - Five ways to finish number 5">
     <div class="grid">
 <article class="card">
-  <a class="thumb" data-live="live/1-restored/index.html" href="live/1-restored/index.html">
-    <img src="img/1-restored.jpg" width="640" height="400" alt="Preview of 1. Restored" loading="lazy">
+  <a class="thumb" href="phase-2/5a-the-brochure/index.html">
+    <img src="img/5a-the-brochure.jpg" width="640" height="400" alt="Preview of 5A. The brochure" loading="lazy">
   </a>
   <div class="card-body">
     <div class="card-head">
-      <span class="num">1</span>
-      <h3><a data-live="live/1-restored/index.html" href="live/1-restored/index.html">Restored</a></h3>
+      <span class="code">5A</span>
+      <h2><a href="phase-2/5a-the-brochure/index.html">The brochure</a></h2>
     </div>
-    <p class="note">Your exact 759px black console, weave background, photo strips, dropdown menus and marque badges - rebuilt sharp for phones and modern screens.</p>
+    <p class="pitch">The one you picked, finished properly with your own cars.</p>
     <div class="actions">
-      <a class="btn primary" data-live="live/1-restored/index.html" href="live/1-restored/index.html">Open &amp; browse site &rarr;</a>
-      <a class="btn ghost" href="https://wa.me/447378276560?text=Hi%2C%20it's%20Steve.%20I%20like%201.%20Restored." target="_blank" rel="noopener">Choose 1</a>
+      <a class="btn primary" href="phase-2/5a-the-brochure/index.html">Open site &rarr;</a>
+      <a class="btn ghost" href="https://wa.me/447378276560?text=Hi%2C%20it's%20Steve.%20I%20like%205A.%20The%20brochure." target="_blank" rel="noopener">Choose 5A</a>
     </div>
   </div>
 </article>
 <article class="card">
-  <a class="thumb" data-live="live/2-opened-up/index.html" href="live/2-opened-up/index.html">
-    <img src="img/2-opened-up.jpg" width="640" height="400" alt="Preview of 2. Opened up" loading="lazy">
+  <a class="thumb" href="phase-2/5b-the-price-list/index.html">
+    <img src="img/5b-the-price-list.jpg" width="640" height="400" alt="Preview of 5B. The price list" loading="lazy">
   </a>
   <div class="card-body">
     <div class="card-head">
-      <span class="num">2</span>
-      <h3><a data-live="live/2-opened-up/index.html" href="live/2-opened-up/index.html">Opened up</a></h3>
+      <span class="code">5B</span>
+      <h2><a href="phase-2/5b-the-price-list/index.html">The price list</a></h2>
     </div>
-    <p class="note">Every part of your site let out of the narrow box onto a full-width black page, with today’s cars shown large and What We Do as seven numbered steps.</p>
+    <p class="pitch">Every car and every price, before you scroll.</p>
     <div class="actions">
-      <a class="btn primary" data-live="live/2-opened-up/index.html" href="live/2-opened-up/index.html">Open &amp; browse site &rarr;</a>
-      <a class="btn ghost" href="https://wa.me/447378276560?text=Hi%2C%20it's%20Steve.%20I%20like%202.%20Opened%20up." target="_blank" rel="noopener">Choose 2</a>
+      <a class="btn primary" href="phase-2/5b-the-price-list/index.html">Open site &rarr;</a>
+      <a class="btn ghost" href="https://wa.me/447378276560?text=Hi%2C%20it's%20Steve.%20I%20like%205B.%20The%20price%20list." target="_blank" rel="noopener">Choose 5B</a>
     </div>
   </div>
 </article>
 <article class="card">
-  <a class="thumb" data-live="live/3-whats-the-word/index.html" href="live/3-whats-the-word/index.html">
-    <img src="img/3-whats-the-word.jpg" width="640" height="400" alt="Preview of 3. What’s the word" loading="lazy">
+  <a class="thumb" href="phase-2/5c-the-road-test/index.html">
+    <img src="img/5c-the-road-test.jpg" width="640" height="400" alt="Preview of 5C. The road test" loading="lazy">
   </a>
   <div class="card-body">
     <div class="card-head">
-      <span class="num">3</span>
-      <h3><a data-live="live/3-whats-the-word/index.html" href="live/3-whats-the-word/index.html">What’s the word</a></h3>
+      <span class="code">5C</span>
+      <h2><a href="phase-2/5c-the-road-test/index.html">The road test</a></h2>
     </div>
-    <p class="note">Opens with John Barker’s evo feature set like a magazine page on black, then turns onto crisp white classifieds for your showroom stock.</p>
+    <p class="pitch">Your cars written up like a proper car magazine, in your words.</p>
     <div class="actions">
-      <a class="btn primary" data-live="live/3-whats-the-word/index.html" href="live/3-whats-the-word/index.html">Open &amp; browse site &rarr;</a>
-      <a class="btn ghost" href="https://wa.me/447378276560?text=Hi%2C%20it's%20Steve.%20I%20like%203.%20What%E2%80%99s%20the%20word." target="_blank" rel="noopener">Choose 3</a>
+      <a class="btn primary" href="phase-2/5c-the-road-test/index.html">Open site &rarr;</a>
+      <a class="btn ghost" href="https://wa.me/447378276560?text=Hi%2C%20it's%20Steve.%20I%20like%205C.%20The%20road%20test." target="_blank" rel="noopener">Choose 5C</a>
     </div>
   </div>
 </article>
 <article class="card">
-  <a class="thumb" data-live="live/4-the-album/index.html" href="live/4-the-album/index.html">
-    <img src="img/4-the-album.jpg" width="640" height="400" alt="Preview of 4. The album" loading="lazy">
+  <a class="thumb" href="phase-2/5d-the-black-plates/index.html">
+    <img src="img/5d-the-black-plates.jpg" width="640" height="400" alt="Preview of 5D. The black plates" loading="lazy">
   </a>
   <div class="card-body">
     <div class="card-head">
-      <span class="num">4</span>
-      <h3><a data-live="live/4-the-album/index.html" href="live/4-the-album/index.html">The album</a></h3>
+      <span class="code">5D</span>
+      <h2><a href="phase-2/5d-the-black-plates/index.html">The black plates</a></h2>
     </div>
-    <p class="note">Forty years of your photographs mounted as numbered album spreads from Coppull Motors to Standish today, finishing at your showroom.</p>
+    <p class="pitch">Your photographs do the talking.</p>
     <div class="actions">
-      <a class="btn primary" data-live="live/4-the-album/index.html" href="live/4-the-album/index.html">Open &amp; browse site &rarr;</a>
-      <a class="btn ghost" href="https://wa.me/447378276560?text=Hi%2C%20it's%20Steve.%20I%20like%204.%20The%20album." target="_blank" rel="noopener">Choose 4</a>
+      <a class="btn primary" href="phase-2/5d-the-black-plates/index.html">Open site &rarr;</a>
+      <a class="btn ghost" href="https://wa.me/447378276560?text=Hi%2C%20it's%20Steve.%20I%20like%205D.%20The%20black%20plates." target="_blank" rel="noopener">Choose 5D</a>
     </div>
   </div>
 </article>
 <article class="card">
-  <a class="thumb" data-live="live/5-the-catalogue/index.html" href="live/5-the-catalogue/index.html">
-    <img src="img/5-the-catalogue.jpg" width="640" height="400" alt="Preview of 5. The catalogue" loading="lazy">
+  <a class="thumb" href="phase-2/5e-the-handbook/index.html">
+    <img src="img/5e-the-handbook.jpg" width="640" height="400" alt="Preview of 5E. The handbook" loading="lazy">
   </a>
   <div class="card-body">
     <div class="card-head">
-      <span class="num">5</span>
-      <h3><a data-live="live/5-the-catalogue/index.html" href="live/5-the-catalogue/index.html">The catalogue</a></h3>
+      <span class="code">5E</span>
+      <h2><a href="phase-2/5e-the-handbook/index.html">The handbook</a></h2>
     </div>
-    <p class="note">A bright white late-1990s Japanese sales brochure with hairline spec tables, wide italic headings, your prints kept sharp, and one touch of red.</p>
+    <p class="pitch">Laid out like the manual in the glovebox.</p>
     <div class="actions">
-      <a class="btn primary" data-live="live/5-the-catalogue/index.html" href="live/5-the-catalogue/index.html">Open &amp; browse site &rarr;</a>
-      <a class="btn ghost" href="https://wa.me/447378276560?text=Hi%2C%20it's%20Steve.%20I%20like%205.%20The%20catalogue." target="_blank" rel="noopener">Choose 5</a>
+      <a class="btn primary" href="phase-2/5e-the-handbook/index.html">Open site &rarr;</a>
+      <a class="btn ghost" href="https://wa.me/447378276560?text=Hi%2C%20it's%20Steve.%20I%20like%205E.%20The%20handbook." target="_blank" rel="noopener">Choose 5E</a>
     </div>
   </div>
 </article>
@@ -210,28 +259,8 @@
 
 <footer>
   <div class="wrap">
-    <p>Every site opens full-screen with working dropdown menus and a slim bar at the top to switch between Original and Variations 1 to 5 on the same page.</p>
+    <p>Wicked Kit &middot; Journey to Online &middot; Every site opens full-screen with working dropdown menus, all 12 real cars, photo galleries, car profiles, and your full history.</p>
   </div>
 </footer>
-
-<script>
-(function () {
-  var brand = new URLSearchParams(location.search).get('brand') === 'steve' ? 'steve' : 'wickedkit';
-  function apply(b) {
-    brand = b;
-    document.querySelectorAll('.seg button').forEach(function (btn) {
-      btn.setAttribute('aria-pressed', String(btn.getAttribute('data-brand') === b));
-    });
-    document.querySelectorAll('a[data-live]').forEach(function (a) {
-      var base = a.getAttribute('data-live');
-      a.setAttribute('href', b === 'steve' ? base + '?brand=steve' : base);
-    });
-  }
-  document.querySelectorAll('.seg button').forEach(function (btn) {
-    btn.addEventListener('click', function () { apply(btn.getAttribute('data-brand')); });
-  });
-  apply(brand);
-})();
-</script>
 </body>
 </html>
